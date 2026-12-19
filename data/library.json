@@ -95,11 +95,11 @@
    "names": [
     "LazyReader-Promo-EN-9x16.mp4"
    ],
-   "reason": "rejected before for: shows 'Gujarati voice ready. It now works offline' toast; also claims documents never uploaded/voices run on your PC and 'Android app coming soon on Google Play' (not allowed facts)",
+   "reason": "rejected by owner",
    "recheck": true,
    "size": 12584943,
    "source": "folder",
-   "status": "held",
+   "status": "rejected",
    "tag": "lib-001"
   },
   "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc": {
