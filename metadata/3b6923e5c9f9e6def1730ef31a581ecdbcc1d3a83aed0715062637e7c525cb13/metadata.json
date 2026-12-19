@@ -1,0 +1,42 @@
+{
+ "analysis": {
+  "duration": 10.125,
+  "errors": [],
+  "has_audio": false,
+  "height": 840,
+  "ok": true,
+  "width": 480
+ },
+ "generated_at": "2026-12-19T10:19:46Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "Opening — female presenter\n\nfarm, polished, welcomina."
+ },
+ "seconds": 100.0,
+ "sha256": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+ "source_name": "created-video-visual-ast_01a22126-f898-7560-9e7a-db0fed29fe43.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Paste text or a web link, choose a voice, press play. That is the whole guide.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Paste text or a web link, choose a voice, press play. That is the whole guide.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Paste text or a web link, choose a voice, press play. That is the whole guide.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Text to Speech in 3 Steps #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "",
+  "text": ""
+ },
+ "vision": {
+  "description": "The contact sheet shows a female presenter in a business suit, with the app screen displaying the \"LazyReader ReadAloud\" logo and text. The app screen also shows a phone interface with text and a blue icon.",
+  "model": "qwen2.5vl:3b"
+ }
+}

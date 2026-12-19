@@ -1,0 +1,47 @@
+{
+ "analysis": {
+  "duration": 52.3,
+  "errors": [
+   "speech: open() got an unexpected keyword argument 'metadata_errors'"
+  ],
+  "has_audio": true,
+  "height": 1080,
+  "ok": false,
+  "width": 1920
+ },
+ "generated_at": "2026-12-19T10:24:42Z",
+ "hold": [
+  "analysis failed: speech: open() got an unexpected keyword argument 'metadata_errors'",
+  "landscape or square (1920x1080): Shorts and Reels need vertical"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "| J LazyReader ReadAloud\n\nAl-generated presenter\n\nMeet\n\nLazyReader\nReadAloud\n\nPDFs and eBooks, read aloud in a natural voice.\n\nChapter 1\nદ\n\nજ LazyReader\nReadAloud [|\n= LazyReader /\n\nLazyReader ReadAloud\nLivery The Lighthouse Keeper ‘chapter\n\nChapter 1\n\nit re a re | 5 t 0 y' ou Ps six, Mara climbed the ninety stops of the old\n\n‘The sea below was grey and restless, and the wind carried the\n\n: smell of salt and rain meric Female\n\n‘She ॥ the great lamp, checked the clockwork, and wrote one\nline inthe logbook.\n\nChapter 2\n\n‘Tonight the line was different. A small boat was drifting rand fotow the txt whe speaing\n\ntowards the rocks, and nobody on the shore had seen it स्किन\n\nAl voice - made on your PC\n= LazyReader\n\nChapter 1\n\nEvery evening at six, Mara climbed the ninety\nsteps of the old lighthouse.\n\nન The sea below was grey and restless, and the\nEvery line\n\nwind carried the smell of salt and rain.\n\nShe lit the great lamp, checked the clockwork,\nand wrote one line in the logbook.\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\n\nGet it from |\n\n== Microsoft Store\n\nFree to download"
+ },
+ "seconds": 201.1,
+ "sha256": "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a",
+ "source_name": "LazyReader-ReadAloud-Trailer-1920x1080_1.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Stop Hearing Page Numbers in Your PDF #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "",
+  "text": ""
+ },
+ "vision": {
+  "description": "The contact sheet shows a promotional video for the LazyReader ReadAloud app, which reads PDFs and eBooks in a natural voice. The video features a woman speaking in a professional setting, and the app's user interface is displayed on the screen. The text on the screen includes \"LazyReader ReadAloud,\" \"PDFs and eBooks, read aloud in a natural voice,\" and \"Text to speech for PDFs & eBooks.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

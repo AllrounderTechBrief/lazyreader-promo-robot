@@ -1,0 +1,47 @@
+{
+ "analysis": {
+  "duration": 34.733333,
+  "errors": [
+   "speech: open() got an unexpected keyword argument 'metadata_errors'"
+  ],
+  "has_audio": true,
+  "height": 1920,
+  "ok": false,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T10:18:05Z",
+ "hold": [
+  "analysis failed: speech: open() got an unexpected keyword argument 'metadata_errors'",
+  "price or offer shown or spoken: found \"limited time\""
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "i Lasyreader ResaAioud\n\nChapter\n\nLazyReader\n= ReadAloud\n\n| :\nazyReader Read. a\n\nfour PDFs and\n\n[211007 every word.\n8 LazyReader Rec\n\nItreads to you\n\nsrry The Lighthouse Keeper\n\nChapter 1\n\nEvery evening at six, Mara climbed the ninety st\n\nlighthouse.\n\nThe sea below was grey and (4\n\nsmell of salt and rain,\n\n‘She ॥ the great lamp, checked the clockwork, and wrote one\n\nline in the logbook.\n\nAl voice - made on your PC\n\nThis Windows app reads them\nto in a voice that sounds\nhuman.\n8 LazyReader Rea\n\nEvery line\n\nChapter 1\nvery @véning at six, Mara climbed ॥\n\nninety steps of the old lighthouse.\n\nThe sea below was grey and restless, and\nthe wind carried the smell of salt and rain.\n\nShe lit the great lamp, checked the\nclockwork, and wrote one line in the\nlogbook.\n\nEvery line up, so you\nnever lose your place.\nहै LazyReader ReadAloud\n\nWorks offline.\n\n@ Works offline\n\nIt works 511127 with no\naccount, and the app never\nuploads your files.\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\nGEEB Altteatures * limited time\n\nMake your reading time work\nsmarter. Try it free at\n\nlazyreader.thestreamic.in\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\nGED attteatures - limited time\n\nLink in description પ.\n\nMake your reading time work\nsmarter. Try it free at\nlazyreader.thestreamic.in"
+ },
+ "seconds": 99.2,
+ "sha256": "1a603212c7669737c21f2d8411bbb966f2a27851972564404a6361ef25a4621d",
+ "source_name": "LazyReader-ReadAloud-Social-Short-1080x1920.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Stop Hearing Page Numbers in Your PDF #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a promotional video for LazyReader ReadAloud, featuring a woman in a suit and text highlighting the app's features such as AI-generated narration, offline functionality, and a free trial. The text on the screen includes phrases like \"It reads to you,\" \"Every line lights up,\" and \"Works offline.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

@@ -1,5 +1,162 @@
 {
  "items": {
+  "1a603212c7669737c21f2d8411bbb966f2a27851972564404a6361ef25a4621d": {
+   "ai": false,
+   "asset_id": 905441623,
+   "asset_name": "1a603212c7669737c21f2d8411bbb966f2a27851972564404a6361ef25a4621d.mp4",
+   "duration": 34.733333,
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "1a603212c7669737c21f2d8411bbb966f2a27851972564404a6361ef25a4621d",
+   "issue": 1,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/1a603212c7669737c21f2d8411bbb966f2a27851972564404a6361ef25a4621d/metadata.json",
+   "names": [
+    "LazyReader-ReadAloud-Social-Short-1080x1920.mp4"
+   ],
+   "size": 9853318,
+   "source": "folder",
+   "status": "held",
+   "tag": "lib-001"
+  },
+  "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13": {
+   "ai": false,
+   "asset_id": 905439127,
+   "asset_name": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13.mp4",
+   "duration": 10.125,
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+   "issue": 2,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13/metadata.json",
+   "names": [
+    "created-video-visual-ast_01a22126-f898-7560-9e7a-db0fed29fe43.mp4"
+   ],
+   "size": 1668425,
+   "source": "folder",
+   "status": "pending_approval",
+   "tag": "lib-001"
+  },
+  "3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b": {
+   "ai": false,
+   "asset_id": 905439818,
+   "asset_name": "3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b.mp4",
+   "duration": 81.166667,
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b",
+   "issue": 3,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b/metadata.json",
+   "names": [
+    "LazyReader-Promo-GU-9x16.mp4"
+   ],
+   "reason": "rejected before for: same as Promo-EN-9x16: 'works offline' toast, privacy/never-uploaded claim, 'coming soon on Google Play'",
+   "recheck": true,
+   "size": 13380529,
+   "source": "folder",
+   "status": "held",
+   "tag": "lib-001"
+  },
+  "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a": {
+   "ai": false,
+   "asset_id": 905441912,
+   "asset_name": "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a.mp4",
+   "duration": 52.3,
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a",
+   "issue": 4,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a/metadata.json",
+   "names": [
+    "LazyReader-ReadAloud-Trailer-1920x1080_1.mp4"
+   ],
+   "size": 27014603,
+   "source": "folder",
+   "status": "held",
+   "tag": "lib-001"
+  },
+  "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67": {
+   "ai": false,
+   "asset_id": 905439347,
+   "asset_name": "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67.mp4",
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67",
+   "kind": "video",
+   "names": [
+    "LazyReader-Promo-EN-9x16.mp4"
+   ],
+   "reason": "rejected before for: shows 'Gujarati voice ready. It now works offline' toast; also claims documents never uploaded/voices run on your PC and 'Android app coming soon on Google Play' (not allowed facts)",
+   "recheck": true,
+   "size": 12584943,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
+  "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc": {
+   "ai": false,
+   "asset_id": 905441239,
+   "asset_name": "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc.mp4",
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc",
+   "kind": "video",
+   "names": [
+    "LazyReader-ReadAloud-Short.mp4"
+   ],
+   "size": 7095239,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
+  "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6": {
+   "ai": false,
+   "asset_id": 905440938,
+   "asset_name": "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6.mp4",
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6",
+   "kind": "video",
+   "names": [
+    "LazyReader-ReadAloud-Short-v3-1080x1920.mp4"
+   ],
+   "size": 10021521,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
+  "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0": {
+   "ai": false,
+   "asset_id": 905442333,
+   "asset_name": "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0.mp4",
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0",
+   "kind": "video",
+   "names": [
+    "PDF Reader short.mp4"
+   ],
+   "size": 5455729,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
+  "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6": {
+   "ai": false,
+   "asset_id": 905440288,
+   "asset_name": "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6.mp4",
+   "first_seen": "2026-12-19T10:14:17Z",
+   "id": "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6",
+   "kind": "video",
+   "names": [
+    "LazyReader-Promo-HI-9x16.mp4"
+   ],
+   "reason": "rejected before for: same as Promo-EN-9x16: 'works offline' toast, privacy/never-uploaded claim, 'coming soon on Google Play'",
+   "recheck": true,
+   "size": 13988166,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
   "img-lr-en-parents": {
    "ai": false,
    "alt": "Lazy Reader library screen on a phone. Text: Small print is hard on their eyes.",
@@ -566,6 +723,6 @@
   }
  },
  "meta": {
-  "review_slots_used": 0
+  "review_slots_used": 1
  }
 }
