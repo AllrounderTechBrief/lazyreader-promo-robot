@@ -45,18 +45,19 @@
    "duration": 81.166667,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b",
-   "issue": 3,
+   "issue": 5,
    "kind": "video",
-   "lang": "en",
+   "lang": "gu",
    "meta": "metadata/3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b/metadata.json",
    "names": [
     "LazyReader-Promo-GU-9x16.mp4"
    ],
    "reason": "rejected before for: same as Promo-EN-9x16: 'works offline' toast, privacy/never-uploaded claim, 'coming soon on Google Play'",
    "recheck": true,
+   "retried": true,
    "size": 13380529,
    "source": "folder",
-   "status": "held",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a": {
@@ -82,9 +83,13 @@
    "ai": false,
    "asset_id": 905439347,
    "asset_name": "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67.mp4",
+   "duration": 72.933333,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67",
+   "issue": 6,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67/metadata.json",
    "names": [
     "LazyReader-Promo-EN-9x16.mp4"
    ],
@@ -92,37 +97,45 @@
    "recheck": true,
    "size": 12584943,
    "source": "folder",
-   "status": "uploaded",
+   "status": "held",
    "tag": "lib-001"
   },
   "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc": {
    "ai": false,
    "asset_id": 905441239,
    "asset_name": "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc.mp4",
+   "duration": 27.366667,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc",
+   "issue": 7,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc/metadata.json",
    "names": [
     "LazyReader-ReadAloud-Short.mp4"
    ],
    "size": 7095239,
    "source": "folder",
-   "status": "uploaded",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6": {
    "ai": false,
    "asset_id": 905440938,
    "asset_name": "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6.mp4",
+   "duration": 34.933333,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6",
+   "issue": 8,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6/metadata.json",
    "names": [
     "LazyReader-ReadAloud-Short-v3-1080x1920.mp4"
    ],
    "size": 10021521,
    "source": "folder",
-   "status": "uploaded",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0": {
@@ -723,6 +736,6 @@
   }
  },
  "meta": {
-  "review_slots_used": 1
+  "review_slots_used": 3
  }
 }

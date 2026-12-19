@@ -1,0 +1,42 @@
+{
+ "analysis": {
+  "duration": 34.933333,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T10:41:55Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "i Lasyreader ResaAioud\n\nChapter\n\nLazyReader\n= ReadAloud\n\n| :\nazyReader Read. a\n\nfour PDFs and\n\n[211007 every word.\n8 LazyReader ke\n\nIt reads to you\n\n‘The Lighthouse Keoper\n\nChapter 1\nEvery evening at six, Mara climbed the ninety steps of the old\nlighthouse,\n\nThe sea below was grey and restless, and the wind carried the\n\n‘smell of salt and rain,\n\n‘She ॥ the great lamp, ch clockwork, and wrote one\n\nline in the logbook,\n\nAlvoice - made on your PC\n\nThis Windows app them\nto you, in a voice that sounds\nhuman.\n® LazyReader [९\n\nEvery line\n\nChapter 1\n\nVery evening at six, Mara climbed the\nninety steps of the old lighthouse.\n\nThe sea below was grey and restless, and\nthe wind carried the smell of salt and rain.\n\nShe lit the great lamp, checked the\nclockwork, and wrote one line in the\nlogbook.\n\nline lights up, so you\nnever lose your place.\na LazyReader ReadAloud\n\nWorks offline.\n\nIt (EIS offline, with no\naccount, and the app never\nuploads your files.\nLazyReader\n\nMake your reading time work\nurea LazyReader\n\nReadAloud today. Give it a try!\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\n\nGet it from |\n\nશ Microsoft Store |\n\nFree to download\n\nMake your reading time work\nsmarter. Try LazyReader\nReadAloud today. Give it a try!"
+ },
+ "seconds": 124.4,
+ "sha256": "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6",
+ "source_name": "LazyReader-ReadAloud-Short-v3-1080x1920.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Transform your PDFs and ebooks into effortless listening with Lazy Reader ReadAloud. No sign-up, works offline, and saves files on your device.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Transform your PDFs and ebooks into effortless listening with Lazy Reader ReadAloud. No sign-up, works offline, and saves files on your device.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Transform your PDFs and ebooks into effortless listening with Lazy Reader ReadAloud. No sign-up, works offline, and saves files on your device.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader ReadAloud: Transform Text into Effortless Listening #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": "Meet laser reader read aloud turn your PDFs and ebooks into effortless listening and follow every word Stop reading your PDFs. This Windows app reads them to you in a voice that sounds human Drop in any PDF ebook or word file and press play Every line lights up so you never lose your place Here's something good bookmark it highlight it add a note It works offline with no account and the app never uploads your files Make your reading time work smarter try laser reader read aloud today. Give it a try"
+ },
+ "vision": {
+  "description": "The app screen shows a woman reading text aloud, with text boxes displaying the original text and the AI-generated audio. The app is called LazyReader ReadAloud and is designed to work offline. The text on-screen includes \"Every evening at six, Mara climbed the ninety steps of the old lighthouse,\" and \"This Windows app reads them to you, in a voice that sounds human.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

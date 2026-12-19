@@ -1,0 +1,45 @@
+{
+ "analysis": {
+  "duration": 72.933333,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T10:37:47Z",
+ "hold": [
+  "price or offer shown or spoken: found \"sale\"",
+  "app-store claim not allowed (Android is invite-only beta): found \"google play\""
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "© Lazy Reader\nOpen anything\n\nOpen a PDF, an e-book, a Word file or a web article, or\nsimply paste some text.\n\nImport document\n\nPride and Prejucice\n\nSmart Clean\nTerapia) 2 words aout mine tering\n\nPreview\n\n‘onaper\n‘niga nan urvrenlyackrowided, hat\n| sale mann possession ofa 9908\nHowever ite known the (૦૯૧૦૯ or vas\n૩ 0૦૪3૦૫૪9૦૦૮. is ४७ iso wel aed\n‘nthe minds of te surrounding toms,\n‘hat 86 5 ૮૦૧08000 ne (0060. propery\nof some one or ter ota 40०७0\n© Lazy Reader\n\n‘SMART CLEAN.\n\nOnly the real text\n\n‘Smart Clean skips page numbers, headers and\nfootnotes. You hear only the real text.\n\nImport document\n\nPride and Prejudice\n\nSmartClean\n\nChapter\nIne ૩ છા unvorsay ૩૮0૦૪1૦696. hat\n2 single manin possesion ofa good\n૧00૦, must bein want (૩ (છ.\nHowever ite known he eens or views\n‘of suc aman maybe on is est entering\n203.0009005; 08 0/00 so wel fred\ninane ming ofthe eurrounding (०8,\n‘hath consdeed te (006૫1 property\nof someone of thro ઉતા Sartore\n[3 Lazy Reader\n\naaa\n\nગુજરાતી\n\nગુજરાત ભારતનું એક સુંદર રાજ્ય છે. અહીંના લોકો મહેનતુ અને મળતાવડા\nછે.\n\nSS\newe 5\n\nગુજ્સત ભારતનું એક સુંદર રાજ્ય છે.\nઅહીંના લોકો મહેનતુ અને મળતાવડા\nછે. અમદાવાદ ગુજરાતનું સૌથી મોટું\nશહેર છે. નવરાત્રીમાં આખું ગુજરાત\nગરબારમે છે.\n© Lazy Reader\n\n૨૦૦% usten\n\nShort on time?\n\nShort on time? Quick listen gives you the key points, or\na one, five or ten minute version.\n\nQuick listen\n\nKey points (about 30 seconds)\n\n‘minute summary\n\nS-minute summary\n\n10-minute summary\n3 Lazy Reader\n\nPrivate by design\n\nPrivate by design. On Windows, the voices run on your\n‘own PC, and your documents are never uploaded.\n\n७ Yourlibrary\n\nક બિ\n00૦૮10૦,\n\nછળ\nNotebook\n\nseid\n8 Lazy reader\n\nStart listening\n\nLazy Reader. Free on the Microsoft Store, and in\nyour browser.\n\nGet\n\nicrosoft Store\n\non\n\nlazyreader.thestreami\nAndroid app coming soon on Google Play"
+ },
+ "seconds": 135.8,
+ "sha256": "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67",
+ "source_name": "LazyReader-Promo-EN-9x16.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Read your PDFs, books, and notes aloud with Lazy Reader. No sign-up required. Listen to Hindi and Gujarati text.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Read your PDFs, books, and notes aloud with Lazy Reader. No sign-up required. Listen to Hindi and Gujarati text.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Read your PDFs, books, and notes aloud with Lazy Reader. No sign-up required. Listen to Hindi and Gujarati text.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader: Text to Speech for PDFs, Books, and Notes #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": "Meet Lazy Reader, your PDFs, books and notes, read aloud. Open a PDF, an e-book, a Word file or a web article, or simply paste some text. Every sentence lights up as it is read, so you can follow along. Smart Clean skips page numbers, headers and footnotes, you hear only the real text. Choose a natural voice, and now Lazy Reader reads Hindi and Gujarati too. Gujarat Bharat no ek sunder raje chhe, ahin na loko mahentu, ane martha urache. Bharat ek Vishal Desh hai, yaaha anek bhaashaayi boli jati hai. Short on time, quick listen gives you the key points, or a one, 5 or 10 minute version. Bookmark, highlight and take notes, set a sleep timer and save chapters as audio. Private by design, on Windows, the voices run on your own PC and your documents are never uploaded. Lazy Reader, free on the Microsoft Store and in your browser."
+ },
+ "vision": {
+  "description": "The contact sheet shows a smartphone app interface for \"Lazy Reader,\" which allows users to open documents, listen to text, and access a quick summary of content. The app is designed with a clean, minimalistic design and features a pink and white color scheme. There are no people visible in the screenshots, and the text on the screen includes descriptions of the app's features and how to use it.",
+  "model": "qwen2.5vl:3b"
+ }
+}

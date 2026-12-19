@@ -1,0 +1,42 @@
+{
+ "analysis": {
+  "duration": 27.366667,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T10:39:50Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "Any PDF, eBook or\nWord file...\n\n..-becomes an audiobook.\n\nછિ LazyReader ReadAloud\nAny PDF, eBook or\nWord file...\n\n...becomes an audiobook.\n\nછિ LazyReader ReadAloud\nNatural Al voices\nread it aloud\n\nEvery sentence highlights as you listen.\nOffline. Private.\n\nYour files never leave your PC.\n\n(No account) No ads\n\nThe Quiet Power of Habits\n\n‘chapter 3: Keeping Going\n=\n\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks\nજ\nLazyReader\nReadAloud\n\nText to speech for PDFs & eBooks"
+ },
+ "seconds": 121.6,
+ "sha256": "839a06d94eb5126bc2b1d33fa338a7d9543e5e3dae9739ea340123fdc36598bc",
+ "source_name": "LazyReader-ReadAloud-Short.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Transform your PDFs, eBooks, and Word files into audiobooks with Lazy Reader Read-Allowed. Listen to every sentence, highlight, and bookmark. Works offline, no ads.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Transform your PDFs, eBooks, and Word files into audiobooks with Lazy Reader Read-Allowed. Listen to every sentence, highlight, and bookmark. Works offline, no ads.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Transform your PDFs, eBooks, and Word files into audiobooks with Lazy Reader Read-Allowed. Listen to every sentence, highlight, and bookmark. Works offline, no ads.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader Read-Allowed: Convert Text to Speech #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": "Don't read it, listen to it. Lazy Reader Read-Allowed turns any PDF, e-book, or word document into an audiobook. Natural AI voices read aloud and highlight every sentence as you listen. Bookmark the moment, highlight in four colors, and add your notes. It works offline and your files never leave your PC. Get Lazy Reader Read-Allowed free on the Microsoft Store."
+ },
+ "vision": {
+  "description": "The app screen shows a text-to-speech feature for PDFs and eBooks, allowing users to convert their files into audiobooks. There is no visible text or people in the image. The readable text on the screen includes \"Any PDF, eBook or Word file... becomes an audiobook,\" \"Natural AI voices read it aloud,\" \"Every sentence highlights as you listen,\" \"The Quiet Power of Habits,\" and \"LazyReader ReadAloud\" logos.",
+  "model": "qwen2.5vl:3b"
+ }
+}
