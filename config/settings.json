@@ -1,6 +1,6 @@
 {
  "paused": false,
- "dry_run": true,
+ "dry_run": false,
  "owner": "AllrounderTechBrief",
  "repo": "AllrounderTechBrief/lazyreader-promo-robot",
  "accounts": [
