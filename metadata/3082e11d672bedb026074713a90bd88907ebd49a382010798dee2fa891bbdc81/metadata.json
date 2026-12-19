@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 18.2,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T12:06:25Z",
+ "hold": [
+  "no \"Lazy Reader\" in file name, speech or on-screen text: may be another app, or the app name is not shown"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "Filmed wide.\nNeed it tall?\n\nMove the frame, keep the shot\nAdd titles in seconds\n\nReady-made styles you can change in place\n(\n\nLV,\n\nYour videos. Your PC.\n\nVistora edits on your own\ncomputer. No upload needed.\n\nVistora for Windows 10 and 11\nન\n\nLv,\n\nYour videos. Your PC.\n\nVistora edits on your own\ncomputer. No upload needed.\n\nVistora for Windows 10 and 1"
+ },
+ "seconds": 62.8,
+ "sha256": "3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81",
+ "source_name": "Vistora 1.5 - Short 2 - Wide to tall 9x16.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Unlock the power of text-to-speech with Lazy Reader. Read PDFs, EPUBs, and Word files aloud in English, Hindi, and Gujarati. Highlights each sentence as it reads.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Unlock the power of text-to-speech with Lazy Reader. Read PDFs, EPUBs, and Word files aloud in English, Hindi, and Gujarati. Highlights each sentence as it reads.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Unlock the power of text-to-speech with Lazy Reader. Read PDFs, EPUBs, and Word files aloud in English, Hindi, and Gujarati. Highlights each sentence as it reads.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader - Text to Speech for Android #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a video editing interface with options for reformatting, adding titles, and exporting to various platforms. There are no people visible, and the text includes phrases like \"Filmed wide. Need it tall?\", \"Reframe for Shorts and Reels\", \"Add titles in seconds\", and \"Export for every platform\".",
+  "model": "qwen2.5vl:3b"
+ }
+}

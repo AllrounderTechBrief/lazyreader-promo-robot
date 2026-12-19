@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 23.8,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T12:07:31Z",
+ "hold": [
+  "no \"Lazy Reader\" in file name, speech or on-screen text: may be another app, or the app name is not shown"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "Phone full of videos?\n\nGet them onto a timeline in a few clicks\n\nલ Vistora દાર EO View 1૦0% Help Open Proect\n\nB Project media\n\nReady to eat 100%\n\n—_\nCemectn pone wih cite nd bh. ss Tt re)\n(Flaster os)\n\nps antes\n\nee કાજ, દરાજ\nWce Younes) ૪ # 0. ૨ ૭ ર\nमर कक ©\n\nren we com ne Ng on hence\n“I Vistora File Edit View 1005 Help OpenProject Alp:\n\nડં moines eee\n\naay Copying video 2 of 50%\n\n£ ‘cancel\n\nRecent ૪\n\nSalzburg view MOV\nEdit on a real timeline\n\nTrim, cut and layer video and audio\n(\n\nLY,\n\nYour videos. Your PC.\n\nVistora edits on your own\ncomputer. No upload needed.\n\nVistora for Windows 10 and 11\nન\n\nLY,\n\nYour videos. Your PC.\n\nVistora edits on your own\ncomputer. No upload needed.\n\nVistora for Windows 10 and 11"
+ },
+ "seconds": 65.9,
+ "sha256": "4eacf1e6a56a951eaa45d8a5540e1386e67a313c0c051abcea7dc75a2885bd47",
+ "source_name": "Vistora 1.5 - Short 1 - From phone to timeline 9x16.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Stop Hearing Page Numbers in Your PDF #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The contact sheet shows a video editing app interface with a focus on transferring and editing video clips. The app screen displays text such as \"Phone full of videos?\", \"Pick the days you filmed\", \"Watch your clips arrive\", and \"Edit on a real timeline\". The text \"Your videos. Your PC.\" is also visible, indicating the app's capabilities.",
+  "model": "qwen2.5vl:3b"
+ }
+}

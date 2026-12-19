@@ -1,0 +1,42 @@
+{
+ "analysis": {
+  "duration": 10.090667,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-19T12:04:02Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "| LazyReader\nLS) ReadAloud\nYOUR\n\n[PDFs] 7\n\nCAN SAN,\n\nસા”\nBS | eRe\n| Reatialoud\n\n9:41 નાજ\n< lazyReader ત્‌ @\n\nReadAloud\n\nThe Quiet Power of Habits -\nChapter 1: How a Habit Begins\n\nઉછ -:\n\nEvery habit follows a simple loop:\na cue, a routine and a reward.\n\n110 ૦૫૦ tells your brain 11\n\nthe routine is the behaviour itself. ક\nThe herarid 9115501 problenat\n\n22222\n\nજ 0:12\n\n“11” QQ ano ન\n\nક READ. LISTEN.\nFOLLOW ALONG.\n| LazyReader\n\nReadAloud\n\n[૯ : 0:2:/8૦૩૯૦\n\nક anyrende come\nLazyReader\n\na સમા Tracer\n<\n\nyy Wabbit whe mace\nહ manies for Te\n\nprecese’\nMoupaised 97 See FO qubing 0. ८शाए\njon. of the 8\n\nrendati\ngmustary પ\n\ngenvs. Tats 0४\n/ READER\nREADALOUD\n\nYOUR READING. YOUR WAY.\n\n| ३\nI=) LazyReader\n\nReadAloud\n\nlazyreader.thestreamic.in\nTRY NOW ૦ [ivireD Time\n\nLave cnattier Eestore more\nLS) LazyReader\nReadAloud\nlazyreader.thestreamic.in\n\nTRY NOW ૦ [REEFORA\n\nLave cnattier Restore more"
+ },
+ "seconds": 72.1,
+ "sha256": "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0",
+ "source_name": "PDF Reader short.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Still reading PDFs? Let them speak! Meet Lazy Reader read aloud. Listen to documents and web pages while following every word. Make reading effortless. Try Lazy Reader today.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Still reading PDFs? Let them speak! Meet Lazy Reader read aloud. Listen to documents and web pages while following every word. Make reading effortless. Try Lazy Reader today.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Still reading PDFs? Let them speak! Meet Lazy Reader read aloud. Listen to documents and web pages while following every word. Make reading effortless. Try Lazy Reader today.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader: Read Aloud Text #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": "Still reading PDFs? Let them speak! Meet lazy reader read aloud. Listen to documents and web pages while following every word. Make reading effortless. Try lazy reader today."
+ },
+ "vision": {
+  "description": "The contact sheet shows a promotional video for the LazyReader ReadAloud app, featuring a woman presenting the app's features. The app screen displays a phone and computer screen showing the app's interface, with text indicating that PDFs, eBooks, and web pages can be read aloud. The app's website URL, lazyreader.thestreamic.in, is also displayed.",
+  "model": "qwen2.5vl:3b"
+ }
+}

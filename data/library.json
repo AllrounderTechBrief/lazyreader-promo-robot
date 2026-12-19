@@ -19,6 +19,25 @@
    "status": "held",
    "tag": "lib-001"
   },
+  "3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81": {
+   "ai": false,
+   "asset_id": 905794924,
+   "asset_name": "3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81.mp4",
+   "duration": 18.2,
+   "first_seen": "2026-12-19T12:01:12Z",
+   "id": "3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81",
+   "issue": 11,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81/metadata.json",
+   "names": [
+    "Vistora 1.5 - Short 2 - Wide to tall 9x16.mp4"
+   ],
+   "size": 6231070,
+   "source": "folder",
+   "status": "held",
+   "tag": "lib-001"
+  },
   "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13": {
    "ai": false,
    "approved_at": "2026-12-19T10:49:47Z",
@@ -60,6 +79,25 @@
    "size": 13380529,
    "source": "folder",
    "status": "pending_approval",
+   "tag": "lib-001"
+  },
+  "4eacf1e6a56a951eaa45d8a5540e1386e67a313c0c051abcea7dc75a2885bd47": {
+   "ai": false,
+   "asset_id": 905794645,
+   "asset_name": "4eacf1e6a56a951eaa45d8a5540e1386e67a313c0c051abcea7dc75a2885bd47.mp4",
+   "duration": 23.8,
+   "first_seen": "2026-12-19T12:01:12Z",
+   "id": "4eacf1e6a56a951eaa45d8a5540e1386e67a313c0c051abcea7dc75a2885bd47",
+   "issue": 12,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/4eacf1e6a56a951eaa45d8a5540e1386e67a313c0c051abcea7dc75a2885bd47/metadata.json",
+   "names": [
+    "Vistora 1.5 - Short 1 - From phone to timeline 9x16.mp4"
+   ],
+   "size": 7835531,
+   "source": "folder",
+   "status": "held",
    "tag": "lib-001"
   },
   "527af7185304d3e21e40c69801ba532c6e4604ab8eb39868c5eca16adc7dcb2a": {
@@ -121,6 +159,36 @@
    "status": "pending_approval",
    "tag": "lib-001"
   },
+  "8f99affea4916779c9b93fa097174b0beeb26589e0a0868385ab9f8181e97ae2": {
+   "ai": false,
+   "asset_id": 905793968,
+   "asset_name": "8f99affea4916779c9b93fa097174b0beeb26589e0a0868385ab9f8181e97ae2.mp4",
+   "first_seen": "2026-12-19T12:01:12Z",
+   "id": "8f99affea4916779c9b93fa097174b0beeb26589e0a0868385ab9f8181e97ae2",
+   "kind": "video",
+   "names": [
+    "Vistora 1.5 - Full trailer 16x9.mp4"
+   ],
+   "size": 21924815,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
+  "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549": {
+   "ai": false,
+   "asset_id": 905795289,
+   "asset_name": "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549.mp4",
+   "first_seen": "2026-12-19T12:01:12Z",
+   "id": "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549",
+   "kind": "video",
+   "names": [
+    "Vistora 1.5 - Short 3 - Every feature 9x16.mp4"
+   ],
+   "size": 13438509,
+   "source": "folder",
+   "status": "uploaded",
+   "tag": "lib-001"
+  },
   "a53e5f6442339836c519d3895d578508190a72863f7cb7b119c34308d37f2fb6": {
    "ai": false,
    "asset_id": 905440938,
@@ -144,24 +212,32 @@
    "ai": false,
    "asset_id": 905442333,
    "asset_name": "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0.mp4",
+   "duration": 10.090667,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0",
+   "issue": 9,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/b70a5f0fa9387265c41d8b66f9bc50c6da8b57b428bd51df3ccd71cce4ac63d0/metadata.json",
    "names": [
     "PDF Reader short.mp4"
    ],
    "size": 5455729,
    "source": "folder",
-   "status": "uploaded",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6": {
    "ai": false,
    "asset_id": 905440288,
    "asset_name": "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6.mp4",
+   "duration": 87.3,
    "first_seen": "2026-12-19T10:14:17Z",
    "id": "c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6",
+   "issue": 10,
    "kind": "video",
+   "lang": "hi",
+   "meta": "metadata/c8194bba6321c2e263cc0d1898f4211d8e81070550e1ddce4391b14de7ddbed6/metadata.json",
    "names": [
     "LazyReader-Promo-HI-9x16.mp4"
    ],
@@ -169,7 +245,7 @@
    "recheck": true,
    "size": 13988166,
    "source": "folder",
-   "status": "uploaded",
+   "status": "held",
    "tag": "lib-001"
   },
   "img-lr-en-parents": {
@@ -738,6 +814,6 @@
   }
  },
  "meta": {
-  "review_slots_used": 3
+  "review_slots_used": 4
  }
 }
