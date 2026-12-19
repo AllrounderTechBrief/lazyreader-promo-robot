@@ -54,6 +54,13 @@ def sync(gh, lib, root=ROOT):
             elif st == 'recheck':
                 it['recheck'], it['reason'] = True, d.get('reason', '')
         lib['items'][sha] = it
+    for it in lib['items'].values():   # one automatic retry for videos held only because a tool crashed
+        m = load_json(Path(root) / it['meta'], None) if it.get('meta') else None
+        if it['status'] == 'held' and m and not it.get('retried') and all(r.startswith('analysis') for r in m['hold']):
+            it['status'], it['retried'] = 'uploaded', True
+            if it.get('issue'):
+                gh.comment(it['issue'], 'The analysis tool crashed, so this was not a real warning. Trying again automatically.'); gh.close_issue(it['issue'])
+            it.pop('issue', None)
     return sum(1 for i in lib['items'].values() if i['status'] == 'uploaded')
 
 

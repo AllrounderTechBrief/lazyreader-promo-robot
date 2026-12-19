@@ -54,7 +54,10 @@ class Backends:
         from faster_whisper import WhisperModel
         if self._whisper is None:
             self._whisper = WhisperModel(self.tm['whisper_model'], device='cpu', compute_type='int8')
-        segs, info = self._whisper.transcribe(str(path), vad_filter=True, beam_size=1)
+        import numpy as np   # decode with ffmpeg ourselves: avoids the PyAV version clash seen in faster-whisper
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'],
+                             capture_output=True, timeout=900, check=True).stdout
+        segs, info = self._whisper.transcribe(np.frombuffer(raw, np.float32), vad_filter=True, beam_size=1)
         return dict(lang=info.language, text=' '.join(s.text.strip() for s in segs))
 
     def ocr(self, frames):

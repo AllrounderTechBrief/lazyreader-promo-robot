@@ -456,3 +456,21 @@ def test_two_accounts(root):
     assert len(made) == 1 and any('skipped' in l for l in logs)
     made.clear(); publisher.run_accounts(S2, lib, state, {}, mk, FakeGH(), root, True, lambda m: None)
     assert not any(c[0] == 'post' for b in made for c in b.calls)   # live flag is ignored without keys
+
+
+def test_tool_crash_gets_one_retry(root):
+    gh = FakeGH(); lib = library.load_lib(root); add_waiting(lib, 1)
+    run_process(root, lib, gh, FakeB(fail=['whisper']), approval_first_n=0)
+    assert lib['items']['s0']['status'] == 'held' and lib['items']['s0']['issue'] == 1
+    gh.assets = {}
+    assert library.sync(gh, lib, root) == 1 and lib['items']['s0']['status'] == 'uploaded' and gh.closed == [1]
+    run_process(root, lib, gh, FakeB(fail=['whisper']), approval_first_n=0)
+    assert lib['items']['s0']['status'] == 'held'          # second crash: stays held for the owner
+    library.sync(gh, lib, root); assert lib['items']['s0']['status'] == 'held'
+
+
+def test_real_speech_path_decodes_without_av():
+    pytest.importorskip('numpy')
+    import subprocess, numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'lavfi', '-i', 'sine=duration=1', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout
+    assert len(np.frombuffer(raw, np.float32)) == 16000
