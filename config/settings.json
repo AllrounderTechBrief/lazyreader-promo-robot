@@ -1,0 +1,36 @@
+{
+ "paused": false,
+ "dry_run": true,
+ "owner": "AllrounderTechBrief",
+ "repo": "AllrounderTechBrief/lazyreader-promo-robot",
+ "accounts": [
+  {"name": "main (YouTube Prerak's tech World)", "key_env": "BUFFER_API_KEY", "org": "6b1bc2c5a04958034d6fe2e8", "services": ["youtube"]},
+  {"name": "dublindiaries6 (YouTube, Instagram, Facebook)", "key_env": "BUFFER_API_KEY_2", "org": "auto", "services": ["youtube", "instagram", "facebook"]}
+ ],
+ "timezone": "Europe/Dublin",
+ "run_note": "Publisher workflow runs Sunday 18:00 Europe/Dublin (publisher.yml). Change the cron there.",
+ "weeks_ahead": 2,
+ "max_queue": 10,
+ "approval_first_n": 5,
+ "max_seconds": 180,
+ "textmaker": {"minutes_cap_per_month": 1200, "max_items_per_run": 4, "whisper_model": "small", "vision_models": ["qwen2.5vl:3b", "moondream"], "frames": 6},
+ "channels": {
+  "youtube":   {"days": ["Tue", "Thu", "Sat"], "time": "14:30", "kinds": ["video"]},
+  "instagram": {"days": ["Wed", "Fri", "Sun"], "time": "14:30", "kinds": ["video", "image"]},
+  "facebook":  {"days": ["Wed", "Fri", "Sun"], "time": "14:30", "kinds": ["video", "image"]}
+ },
+ "hold_patterns": {
+  "chat messages shown or spoken": ["whats\\s?app", "telegram", "imessage", "group chat", "chat messages?", "वॉट्सऐप", "व्हाट्सएप", "વોટ્સએપ", "વૉટ્સએપ"],
+  "'best' / No.1 claim": ["\\bbest\\b", "\\bno\\.?\\s?1\\b", "\\bnumber one\\b", "#1\\b", "top[- ]rated", "world'?s (best|first)"],
+  "rating shown or spoken": ["\\b\\d(\\.\\d)?\\s?(/|out of)\\s?5\\b", "\\bstars?\\b", "5-star", "★", "\\brated\\b", "\\breviews?\\b"],
+  "price or offer shown or spoken": ["[€$£₹]\\s?\\d", "\\b\\d+\\s?(usd|eur|inr|rs\\.?|rupees|dollars|euros)\\b", "limited time", "discount", "% off", "\\bsale\\b"],
+  "app-store claim not allowed (Android is invite-only beta)": ["google play", "play store", "coming soon"]
+ },
+ "competitors": ["speechify", "naturalreader", "natural reader", "voice dream", "audible", "kindle", "elevenlabs", "balabolka", "pocket", "narakeet", "murf", "@voice", "google play books", "apple books", "librivox"],
+ "hindi_gujarati_pdf_pattern": "\\bpdf\\b",
+ "test_channels": [
+  {"id": "6b1bc8ed5ead0a865d931f3d", "name": "Prerak's tech World", "service": "youtube"},
+  {"id": "test-instagram", "name": "Instagram (once connected)", "service": "instagram"},
+  {"id": "test-facebook", "name": "Facebook (once connected)", "service": "facebook"}
+ ]
+}

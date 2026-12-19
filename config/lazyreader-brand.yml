@@ -1,0 +1,53 @@
+# Text templates and rules for Lazy Reader posts. Edit freely; the robot reads this file on every run.
+# Hindi and Gujarati texts below come from the reviewed items JP approved earlier; the small models are weak there, so only these are used for hi/gu.
+site: lazyreader.thestreamic.in
+footer: |-
+  Free on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in
+  Android app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.
+voice_line: "Narration: AI voice · App sound: real Lazy Reader recording"   # set to "" if a video has a human voice
+short_footer: "Free: lazyreader.thestreamic.in\n(AI voice narration)"
+facts:
+  - "Reads text aloud: paste text or a web link, or open a PDF, e-book (EPUB) or Word file."
+  - "English, Hindi and Gujarati. Highlights each sentence as it reads."
+  - "Smart Clean skips page numbers, headers and footnotes. Quick listen gives key points."
+  - "Bookmarks, highlights, notes, sleep timer. Android can save as audio."
+  - "Works offline and files stay on the device."
+  - "Free on Microsoft Store and in the browser. No sign-up."
+hashtags:
+  en: ["#Shorts", "#TextToSpeech", "#ReadAloud", "#PDFReader", "#StudyTips", "#LazyReader"]
+  hi: ["#Shorts", "#Hindi", "#HindiTextToSpeech", "#LazyReader"]
+  gu: ["#Shorts", "#Gujarati", "#ગુજરાતી", "#GujaratiTextToSpeech", "#LazyReader"]
+templates:
+  en:
+    - {hook: "Long day, long PDF? Let your phone do the reading.", title: "Eyes Tired? Listen to Your Book Instead"}
+    - {hook: "PDF, e-book, Word file or web link: open it and press play. Every sentence lights up as it is read.", title: "PDF, Ebook or Web Page: Make It Talk"}
+    - {hook: "Paste text or a web link, choose a voice, press play. That is the whole guide.", title: "Text to Speech in 3 Steps"}
+    - {hook: "Nobody wants to hear page numbers. Smart Clean skips page numbers, headers and footnotes.", title: "Stop Hearing Page Numbers in Your PDF"}
+  hi:
+    - {hook: "पढ़िए नहीं, सुनिए। हिंदी लिखा हुआ पेस्ट करें, प्ले दबाएँ और सुनें।", title: "अब पढ़ना नहीं, सुनना है | Hindi Read Aloud"}
+    - {hook: "पापा को छोटे अक्षर पढ़ने में दिक्कत होती है? उन्हें सुनने दीजिए।", title: "पढ़कर सुनाने वाला फ्री ऐप | Hindi Text to Speech"}
+  gu:
+    - {hook: "વાંચો નહીં, સાંભળો. ગુજરાતી લખાણ પેસ્ટ કરો, પ્લે દબાવો અને સાંભળો.", title: "ગુજરાતી લખાણ સાંભળો, મફત | Gujarati Read Aloud"}
+    - {hook: "સાંભળો અને સાથે-સાથે જુઓ: જે વાક્ય વંચાય છે તે હાઇલાઇટ થાય છે.", title: "સાંભળો અને સાથે વાંચો | Gujarati Read Along"}
+# Words a generated hook or title must never contain (the template is used instead if they appear).
+banned_in_generated:
+  - best
+  - "no.1"
+  - "no. 1"
+  - number one
+  - rated
+  - rating
+  - stars
+  - reviews
+  - award
+  - million
+  - users
+  - whatsapp
+  - guaranteed
+  - limited time
+  - discount
+  - offer
+  - google play
+  - coming soon
+  - hindi pdf
+  - gujarati pdf

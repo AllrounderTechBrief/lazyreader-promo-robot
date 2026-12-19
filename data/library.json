@@ -1,0 +1,571 @@
+{
+ "items": {
+  "img-lr-en-parents": {
+   "ai": false,
+   "alt": "Lazy Reader library screen on a phone. Text: Small print is hard on their eyes.",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-lr-en-parents",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-lr-en-parents"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Small print is hard on their eyes. Set up Lazy Reader for your parents: paste text or a web link and it is read aloud in English, हिंदी or ગુજરાતી.\n\nFree, in the browser 👉 lazyreader.thestreamic.in\n\n#Parents #Grandparents #Hindi #Gujarati"
+    ],
+    "short": [
+     "Small print is hard on older eyes. Lazy Reader reads text aloud in English, Hindi and Gujarati.\nFree, in the browser: lazyreader.thestreamic.in\n#Accessibility"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/lr-en-parents.jpg"
+  },
+  "img-lr-en-students": {
+   "ai": false,
+   "alt": "Lazy Reader on a phone showing a short summary of biology notes. Text: Long chapter? Get the key points.",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-lr-en-students",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-lr-en-students"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Long chapter tonight? Quick listen gives you the key points of your notes. Then hear the whole chapter on the way to class.\n\nFree, no sign-up 👉 lazyreader.thestreamic.in\n\n#StudyTips #Students #ExamPrep #TextToSpeech"
+    ],
+    "linkedin": [
+     "A long chapter is easier to start when you know its main points.\n\nQuick listen in Lazy Reader gives the key points of a document first. Then you can hear the full text, with each sentence highlighted.\n\nFree on the Microsoft Store and in the browser:\nlazyreader.thestreamic.in\n\n#Learning #Students #TextToSpeech"
+    ],
+    "short": [
+     "Long chapter tonight? Quick listen gives you the key points, then reads the rest aloud.\nFree, no sign-up: lazyreader.thestreamic.in\n#StudyTips"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/lr-en-students.jpg"
+  },
+  "img-lr-en-too-tired": {
+   "ai": false,
+   "alt": "Lazy Reader on a phone reading a story with one sentence highlighted. Text: Too tired to read? Let it read to you.",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-lr-en-too-tired",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-lr-en-too-tired"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Too tired to read? Open a PDF, an e-book, a Word file or a web link and press play.\n\nFree, no sign-up 👉 lazyreader.thestreamic.in\n\n#ReadAloud #TextToSpeech #Audiobook #Books"
+    ],
+    "linkedin": [
+     "Most of us have a reading list that only grows.\n\nLazy Reader, an app I built, reads PDFs, e-books, Word files and web articles aloud and highlights each sentence, so you can listen on a walk or follow on the screen.\n\nFree on the Microsoft Store and in the browser, no sign-up:\nlazyreader.thestreamic.in\n\n#Productivity #TextToSpeech #Accessibility"
+    ],
+    "short": [
+     "Too tired to read? Open a PDF, e-book or web link in Lazy Reader and press play.\nFree, no sign-up: lazyreader.thestreamic.in\n#ReadAloud"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/lr-en-too-tired.jpg"
+  },
+  "img-lr-gu-sambhlo": {
+   "ai": false,
+   "alt": "Lazy Reader reading Gujarati text on a phone. Text in Gujarati: Do not read, listen.",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-lr-gu-sambhlo",
+   "kind": "image",
+   "lang": "gu",
+   "names": [
+    "img-lr-gu-sambhlo"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "વાંચો નહીં, સાંભળો. ગુજરાતી લખાણ પેસ્ટ કરો, પ્લે દબાવો અને સાંભળો.\n\nમફત, સાઇન-અપ નહીં 👉 lazyreader.thestreamic.in\n\n#Gujarati #ગુજરાતી #GujaratiTextToSpeech"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/lr-gu-sambhlo.jpg"
+  },
+  "img-lr-hi-suniye": {
+   "ai": false,
+   "alt": "Lazy Reader reading Hindi text on a phone. Text in Hindi: Do not read, listen.",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-lr-hi-suniye",
+   "kind": "image",
+   "lang": "hi",
+   "names": [
+    "img-lr-hi-suniye"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "पढ़िए नहीं, सुनिए। हिंदी लिखा हुआ पेस्ट करें, प्ले दबाएँ और सुनें।\n\nमुफ़्त, साइन-अप नहीं 👉 lazyreader.thestreamic.in\n\n#Hindi #हिंदी #HindiTextToSpeech #PadhaiTips"
+    ],
+    "short": [
+     "हिंदी लिखा हुआ पेस्ट करें और Lazy Reader पढ़कर सुनाएगा।\nमुफ़्त: lazyreader.thestreamic.in\n#Hindi #TextToSpeech"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/lr-hi-suniye.jpg"
+  },
+  "img-mv-full": {
+   "ai": false,
+   "alt": "Media Vault for Windows copying photos from a phone, shown with example data. Text: Phone full of memories?",
+   "app": "Media Vault",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-mv-full",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-mv-full"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Phone full of memories? Media Vault copies iPhone photos and videos to your own drive, checks every copy and sorts them by place and month.\n\nIn testing for Windows, early access is open 👉 vaultstudio.thestreamic.in/media-vault\nExample data shown.\n\n#iPhone #PhotoBackup #WindowsApps"
+    ],
+    "short": [
+     "iPhone full? Media Vault copies photos and videos to your own drive and checks every copy.\nEarly access (Windows): vaultstudio.thestreamic.in/media-vault\n#PhotoBackup"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/mv-full.jpg"
+  },
+  "img-vi-eraser": {
+   "ai": false,
+   "alt": "Two versions of a park photo. Before: two people on the path. After: the path is empty. Text: Great photo. Wrong people in it.",
+   "app": "Vista Image Studio",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-vi-eraser",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-vi-eraser"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Great photo, wrong people in it? Mark them with Magic Eraser and they are gone.\n\nFree, in your browser 👉 vistaimagestudio.thestreamic.in\n\n#PhotoEditing #MagicEraser #TravelPhotography #PhotoEditor"
+    ],
+    "linkedin": [
+     "Cleaning up a photo should not need a heavy program.\n\nIn Vista Image Studio, a photo editor I am building, you mark what should go and Magic Eraser removes it. It runs in the browser, also on a phone, and is free to use.\n\nvistaimagestudio.thestreamic.in\n\n#PhotoEditing #SmallBusiness #WebApps"
+    ],
+    "short": [
+     "Great photo, wrong people in it? Mark them with Magic Eraser and they are gone.\nFree, in your browser: vistaimagestudio.thestreamic.in\n#PhotoEditing"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/vi-eraser.jpg"
+  },
+  "img-vs-trip": {
+   "ai": false,
+   "alt": "Vault Studio for Windows showing phone videos grouped by day, with example data. Text: 400 clips. One rough cut.",
+   "app": "Vault Studio",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "img-vs-trip",
+   "kind": "image",
+   "lang": "en",
+   "names": [
+    "img-vs-trip"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Plug in your phone, pick the days, and Vault Studio copies the videos to your PC and joins them in order.\n\nFree during early access, for Windows 👉 vaultstudio.thestreamic.in\n\n#TravelVlog #VideoEditing #YouTubeTips"
+    ],
+    "linkedin": [
+     "The slow part of a travel video is often the start: getting the clips off the phone and into order.\n\nVault Studio, a Windows app I am building, copies phone videos day by day and joins them into one rough cut in time order. Early access is free:\nvaultstudio.thestreamic.in\n\nThe picture shows example data.\n\n#VideoEditing #ContentCreation #WindowsApps"
+    ],
+    "short": [
+     "Hundreds of trip clips on the phone? Vault Studio copies them to your PC and joins them in order.\nFree during early access (Windows): vaultstudio.thestreamic.in\n#TravelVlog"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/banners/vs-trip.jpg"
+  },
+  "lr-en-english-hindi-gujarati": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-en-english-hindi-gujarati",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-en-english-hindi-gujarati"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Hindi and Gujarati text, read aloud in a natural voice. Paste it and press play.\nहिंदी लिखा हुआ पेस्ट करें और सुनें।\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader #Hindi",
+     "For families who speak more than one language: paste text in English, Hindi or Gujarati and listen.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader #Hindi"
+    ],
+    "short": [
+     "Paste Hindi, Gujarati or English text and Lazy Reader reads it aloud.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "Paste Hindi or Gujarati Text and Listen #Shorts",
+     "Read Hindi and Gujarati Aloud for Your Parents #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/en-english-hindi-gujarati.mp4"
+  },
+  "lr-en-open-anything": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-en-open-anything",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-en-open-anything"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "PDF, EPUB, Word or a web page: if it has text, you can listen to it.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+    ],
+    "short": [
+     "PDF, EPUB, Word or a web page: open it and listen.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "Open Any Document and Listen #Shorts",
+     "Make a Word File Read Itself Aloud #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/en-open-anything.mp4"
+  },
+  "lr-en-smart-clean-quick-listen": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-en-smart-clean-quick-listen",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-en-smart-clean-quick-listen"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Nobody wants to hear \"page 14 of 80\". Smart Clean skips page numbers, headers and footnotes.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader",
+     "Short on time? Quick listen gives you the key points first.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+    ],
+    "short": [
+     "Smart Clean skips page numbers, headers and footnotes, so you hear only the text.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "Stop Hearing Page Numbers in Your PDF #Shorts",
+     "Get the Key Points of a Long PDF by Ear #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/en-smart-clean-quick-listen.mp4"
+  },
+  "lr-en-too-tired-to-read": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-en-too-tired-to-read",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-en-too-tired-to-read"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Long day, long PDF? Let your phone do the reading.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader",
+     "Put the book down and keep the story going. Lazy Reader reads it to you.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+    ],
+    "short": [
+     "Long day, long PDF? Let your phone do the reading.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech",
+     "Put the book down and keep the story going. Lazy Reader reads it to you.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "Eyes Tired? Listen to Your Book Instead #Shorts",
+     "Read a PDF Without Looking at the Screen #Shorts",
+     "Bedtime Reading, Read to You #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/en-too-tired-to-read.mp4"
+  },
+  "lr-gu-bookmarks-notes-sleep": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-gu-bookmarks-notes-sleep",
+   "kind": "video",
+   "lang": "gu",
+   "names": [
+    "lr-gu-bookmarks-notes-sleep"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "સાંભળતાં-સાંભળતાં બુકમાર્ક, હાઇલાઇટ અને નોટ્સ. સૂતી વખતે સ્લીપ ટાઇમર.\nBookmarks, notes and a sleep timer.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #Gujarati #ગુજરાતી #GujaratiTextToSpeech #TextToSpeech #LazyReader"
+    ],
+    "titles": [
+     "સૂતાં પહેલાં સાંભળો: સ્લીપ ટાઇમર સાથે #Shorts",
+     "સાંભળતાં નોટ્સ લખો | Study App in Gujarati #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/gu-bookmarks-notes-sleep.mp4"
+  },
+  "lr-gu-listen-and-follow": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-gu-listen-and-follow",
+   "kind": "video",
+   "lang": "gu",
+   "names": [
+    "lr-gu-listen-and-follow"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "સાંભળો અને સાથે-સાથે જુઓ: જે વાક્ય વંચાય છે તે હાઇલાઇટ થાય છે.\nListen and follow along in Gujarati.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #Gujarati #ગુજરાતી #GujaratiTextToSpeech #TextToSpeech #LazyReader"
+    ],
+    "titles": [
+     "સાંભળો અને સાથે વાંચો | Gujarati Read Along #Shorts",
+     "પરીક્ષાની તૈયારી સાંભળીને કરો #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/gu-listen-and-follow.mp4"
+  },
+  "lr-gu-real-app-gujarati-reading": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-gu-real-app-gujarati-reading",
+   "kind": "video",
+   "lang": "gu",
+   "names": [
+    "lr-gu-real-app-gujarati-reading"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "ગુજરાતી લખાણ વાંચવું અઘરું લાગે છે? પેસ્ટ કરો અને સાંભળો.\nGujarati text, read aloud on the real Android app.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #Gujarati #ગુજરાતી #GujaratiTextToSpeech #TextToSpeech #LazyReader",
+     "દાદા-દાદી માટે: ગુજરાતી લખાણ હવે સાંભળી શકાય.\nGujarati text to speech, shown on the real Android app.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #Gujarati #ગુજરાતી #GujaratiTextToSpeech #TextToSpeech #LazyReader"
+    ],
+    "titles": [
+     "ગુજરાતી લખાણ સાંભળો, મફત | Gujarati Read Aloud #Shorts",
+     "દાદા-દાદી માટે ગુજરાતી વાંચી સંભળાવતી એપ #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/gu-real-app-gujarati-reading.mp4"
+  },
+  "lr-hi-ai-father-son-listen-9x16": {
+   "ai": true,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-hi-ai-father-son-listen-9x16",
+   "kind": "video",
+   "lang": "hi",
+   "names": [
+    "lr-hi-ai-father-son-listen-9x16"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "पापा को छोटे अक्षर पढ़ने में दिक्कत होती है? उन्हें सुनने दीजिए।\nA son shows his father how Lazy Reader reads aloud. (AI-generated video)\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nAI-generated video and AI voice\n\n#Shorts #Hindi #HindiTextToSpeech #Parents #LazyReader"
+    ],
+    "titles": [
+     "पापा के लिए: पढ़कर सुनाने वाला ऐप #Shorts",
+     "अब पढ़ना नहीं, सुनना है | Hindi Read Aloud #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/hi-ai-father-son-listen-9x16.mp4"
+  },
+  "lr-howto-english-9x16": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-howto-english-9x16",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-howto-english-9x16"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Choose a voice, paste text or a web link, press play. That is the whole guide.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+    ],
+    "short": [
+     "Choose a voice, paste text or a web link, press play. Recorded on the real Android app.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "Text to Speech in 3 Steps, Real App Recording #Shorts",
+     "Turn an Article Into Audio in Seconds #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/howto-english-9x16.mp4"
+  },
+  "lr-reel-english-50s-9x16": {
+   "ai": false,
+   "alt": "",
+   "app": "Lazy Reader",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "lr-reel-english-50s-9x16",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "lr-reel-english-50s-9x16"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "PDF, e-book, Word file or web link: open it and press play. Every sentence lights up as it is read.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader",
+     "Three languages, one reader: English, Hindi and Gujarati.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+    ],
+    "short": [
+     "PDF, e-book, Word file or web link: open it, press play, and every sentence lights up as it is read.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+    ],
+    "titles": [
+     "PDF, Ebook or Web Page: Make It Talk #Shorts",
+     "One Free Reader for English, Hindi and Gujarati #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/Lazy-Reader/social-library/videos/reel-english-50s-9x16.mp4"
+  },
+  "media-vault-how-en": {
+   "ai": false,
+   "alt": "",
+   "app": "Media Vault",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "media-vault-how-en",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "media-vault-how-en"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Phone full? Copy your iPhone photos and videos to your own drive in 3 steps: plug in, choose where, start.\n\nMedia Vault for Windows is in testing. Join early access 👉 vaultstudio.thestreamic.in/media-vault\nReal screen recording, private photos blurred. Voice: AI\n\n#iPhone #PhotoBackup #PhoneStorage #WindowsTips #MediaVault"
+    ],
+    "short": [
+     "iPhone full? Plug in, choose a drive, start: how Media Vault copies photos and videos to your own drive and checks every copy.\nEarly access (Windows): vaultstudio.thestreamic.in/media-vault\n(AI voice) #PhotoBackup"
+    ],
+    "titles": [
+     "How to Copy All iPhone Photos to Your PC in 3 Steps #Shorts",
+     "iPhone Storage Full? Copy Everything to a Drive #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/media-vault-how-it-works-en-9x16.mp4"
+  },
+  "media-vault-how-hi": {
+   "ai": false,
+   "alt": "",
+   "app": "Media Vault",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "media-vault-how-hi",
+   "kind": "video",
+   "lang": "hi",
+   "names": [
+    "media-vault-how-hi"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "फ़ोन भर गया? iPhone की फ़ोटो और वीडियो अपनी ड्राइव में कॉपी करें, सिर्फ़ 3 कदम में: जोड़िए, जगह चुनिए, शुरू कीजिए।\nCopy iPhone photos to your PC, explained in Hindi.\n\nMedia Vault (Windows) अभी टेस्टिंग में है। Early access 👉 vaultstudio.thestreamic.in/media-vault\nReal screen recording, private photos blurred. Voice: AI\n\n#iPhone #Hindi #PhotoBackup #TechHindi #MediaVault"
+    ],
+    "titles": [
+     "iPhone Ki Photo PC Mein Kaise Copy Kare | 3 कदम #Shorts",
+     "iPhone Storage Full? फ़ोटो ड्राइव में कॉपी करें #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/media-vault-how-it-works-hi-9x16.mp4"
+  },
+  "vi-magic-eraser": {
+   "ai": false,
+   "alt": "",
+   "app": "Vista Image Studio",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "vi-magic-eraser",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "vi-magic-eraser"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Someone walked into your photo? Mark them with Magic Eraser and they are gone.\nफोटो से अनचाही चीज़ हटाइए, फ्री, मोबाइल ब्राउज़र में।\n\nTry it free 👉 vistaimagestudio.thestreamic.in\nReal screen recording.\n\n#Shorts #PhotoEditing #MagicEraser #PhotoEditor #Hindi"
+    ],
+    "short": [
+     "Someone walked into your photo? Mark them with Magic Eraser and they are gone.\nFree, in your browser: vistaimagestudio.thestreamic.in\n#PhotoEditing"
+    ],
+    "titles": [
+     "Remove People From a Photo in Your Browser #Shorts",
+     "Photo Se Object Kaise Hataye? Free Tool #Shorts",
+     "Strangers in Your Photo? Erase Them #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/EditPilot/media/vista-magic-eraser-9x16.mp4"
+  },
+  "vi-remove-background": {
+   "ai": false,
+   "alt": "",
+   "app": "Vista Image Studio",
+   "first_seen": "2026-12-19T08:09:43Z",
+   "id": "vi-remove-background",
+   "kind": "video",
+   "lang": "en",
+   "names": [
+    "vi-remove-background"
+   ],
+   "source": "legacy",
+   "status": "approved",
+   "texts": {
+    "captions": [
+     "Selling something online? A clean photo helps. Open it, click Remove Background, done.\n\nRuns in your browser, no account needed 👉 vistaimagestudio.thestreamic.in\nReal screen recording.\n\n#Shorts #PhotoEditing #RemoveBackground #SmallBusiness"
+    ],
+    "short": [
+     "Selling something online? Open the photo, click Remove Background, done.\nFree, in your browser: vistaimagestudio.thestreamic.in\n#PhotoEditing"
+    ],
+    "titles": [
+     "Cut Out Any Photo in One Click #Shorts",
+     "Clean Product Photos Without a Studio #Shorts"
+    ]
+   },
+   "url": "https://raw.githubusercontent.com/AllrounderTechBrief/TheTechbrief-V2/main/marketing/reels/videos/vista-reel-remove-background-9x16.mp4"
+  }
+ },
+ "meta": {
+  "review_slots_used": 0
+ }
+}

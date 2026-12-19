@@ -1,0 +1,227 @@
+{
+ "files": {
+  "Boy_rubbing_eyes_while_studying_5a0d55a0 (1).mp4": {
+   "reason": "identical copy of Boy_rubbing_eyes_while_studying_5a0d55a0.mp4 (rejected)",
+   "size": 1629532,
+   "status": "duplicate"
+  },
+  "Boy_rubbing_eyes_while_studying_5a0d55a0.mp4": {
+   "reason": "landscape: not used for Shorts (1280x720; AI-generated people, no app footage)",
+   "size": 1629532,
+   "status": "rejected"
+  },
+  "Boy_using_reading_application_cfa6c261.mp4": {
+   "reason": "landscape: not used for Shorts (1280x720)",
+   "size": 2317334,
+   "status": "rejected"
+  },
+  "Creating_app_end_card_design_38650e63.mp4": {
+   "reason": "landscape: not used for Shorts (1280x720)",
+   "size": 1835139,
+   "status": "rejected"
+  },
+  "LazyReader (ads1).mp4": {
+   "reason": "too large",
+   "size": 101976408,
+   "status": "rejected"
+  },
+  "LazyReader Father Kirtibhai and alkesh son.mp4": {
+   "note": "AI-generated people; resized by Claude",
+   "size": 136272249,
+   "status": "added",
+   "video": "hi-ai-father-son-listen-9x16.mp4 + hi-ai-father-son-listen-16x9.mp4"
+  },
+  "LazyReader Shorts Best english only-HowTo-EN-9x16-Real.mp4": {
+   "size": 5679050,
+   "status": "duplicate",
+   "video": "howto-english-9x16.mp4"
+  },
+  "LazyReader-HowTo-EN-16x9-Real.mp4": {
+   "size": 4879094,
+   "status": "duplicate",
+   "video": "howto-english-16x9.mp4"
+  },
+  "LazyReader-HowTo-GU-16x9.mp4": {
+   "reason": "contains the WhatsApp chat reading step",
+   "size": 25488559,
+   "status": "rejected"
+  },
+  "LazyReader-HowTo-GU-9x16.mp4": {
+   "reason": "contains the WhatsApp chat reading step; a cut without it is gu-full-guide.mp4",
+   "size": 32791735,
+   "status": "rejected"
+  },
+  "LazyReader-HowTo-GUJ WITH Recording-16x9.mp4": {
+   "reason": "contains the WhatsApp chat reading step",
+   "size": 26790846,
+   "status": "rejected"
+  },
+  "LazyReader-HowTo-GUJ-16x9.mp4": {
+   "reason": "contains the WhatsApp chat reading step",
+   "size": 25488559,
+   "status": "rejected"
+  },
+  "LazyReader-HowTo-HI-16x9.mp4": {
+   "reason": "contains the WhatsApp chat reading step",
+   "size": 27430729,
+   "status": "rejected"
+  },
+  "LazyReader-HowTo-HI-9x16.mp4": {
+   "reason": "contains the WhatsApp chat reading step; needs a cut without it",
+   "size": 34971504,
+   "status": "rejected"
+  },
+  "LazyReader-PosterArt-1440x2160.png": {
+   "size": 2120610,
+   "status": "ignored"
+  },
+  "LazyReader-PosterArt-720x1080.png": {
+   "size": 363023,
+   "status": "ignored"
+  },
+  "LazyReader-Promo-EN-16x9.mp4": {
+   "reason": "landscape: not used for Shorts",
+   "size": 9868655,
+   "status": "rejected"
+  },
+  "LazyReader-Promo-EN-9x16.mp4": {
+   "reason": "rejected before for: shows 'Gujarati voice ready. It now works offline' toast; also claims documents never uploaded/voices run on your PC and 'Android app coming soon on Google Play' (not allowed facts)",
+   "size": 12584943,
+   "status": "recheck"
+  },
+  "LazyReader-Promo-GU-9x16.mp4": {
+   "reason": "rejected before for: same as Promo-EN-9x16: 'works offline' toast, privacy/never-uploaded claim, 'coming soon on Google Play'",
+   "size": 13380529,
+   "status": "recheck"
+  },
+  "LazyReader-Promo-GUJ-16x9.mp4": {
+   "reason": "landscape: not used for Shorts",
+   "size": 10657586,
+   "status": "rejected"
+  },
+  "LazyReader-Promo-HI-16x9.mp4": {
+   "reason": "landscape: not used for Shorts",
+   "size": 11355209,
+   "status": "rejected"
+  },
+  "LazyReader-Promo-HI-9x16.mp4": {
+   "reason": "rejected before for: same as Promo-EN-9x16: 'works offline' toast, privacy/never-uploaded claim, 'coming soon on Google Play'",
+   "size": 13988166,
+   "status": "recheck"
+  },
+  "LazyReader-Short-15s-A.mp4": {
+   "reason": "AI-generated presenter with AI narration, no on-screen AI-voice label, and mock-up UI instead of real app footage",
+   "size": 5040911,
+   "status": "rejected"
+  },
+  "LazyReader-Short-15s-B-free-CTA.mp4": {
+   "reason": "AI-generated presenter with AI narration, no on-screen AI-voice label, and mock-up UI instead of real app footage; also claims 'All features free for a limited time'",
+   "size": 5143732,
+   "status": "rejected"
+  },
+  "LazyReader-Short-15s-en.srt": {
+   "size": 337,
+   "status": "ignored"
+  },
+  "LazyReader-Store-Icon-1024.png": {
+   "size": 1081882,
+   "status": "ignored"
+  },
+  "LazyReader-Store-Trailer-15s-1920x1080.mp4": {
+   "reason": "landscape: not used for Shorts",
+   "size": 10480998,
+   "status": "rejected"
+  },
+  "LazyReader-Store-Trailer-15s-AudioDescription.mp3": {
+   "size": 360045,
+   "status": "ignored"
+  },
+  "LazyReader-Store-Trailer-15s-en.vtt": {
+   "size": 345,
+   "status": "ignored"
+  },
+  "LazyReader-Store-Trailer-15s-thumbnail-1920x1080.png": {
+   "size": 1215726,
+   "status": "ignored"
+  },
+  "LazyReader.mp4": {
+   "reason": "too large",
+   "size": 102487050,
+   "status": "rejected"
+  },
+  "Media Valut how it works.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 8819579,
+   "status": "ignored"
+  },
+  "Media Valut how it works1.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 39799581,
+   "status": "ignored"
+  },
+  "Mother_comforting_son_in_study_a97a95b4.mp4": {
+   "reason": "landscape: not used for Shorts (1280x720)",
+   "size": 2046179,
+   "status": "rejected"
+  },
+  "Mother_showing_laptop_to_son_d04c3b4f.mp4": {
+   "reason": "landscape: not used for Shorts (1280x720)",
+   "size": 1708280,
+   "status": "rejected"
+  },
+  "Neon Purple Book and Audio Icon (1).png": {
+   "size": 1562720,
+   "status": "ignored"
+  },
+  "Neon Purple Book and Audio Icon.png": {
+   "size": 1562720,
+   "status": "ignored"
+  },
+  "PDF Reader short 15 Sec viral.mp4": {
+   "reason": "AI-generated presenter with AI narration, no on-screen AI-voice label, and mock-up UI instead of real app footage (AI-generated fake screens with garbled text and a 'Sign Up' button)",
+   "size": 8370725,
+   "status": "rejected"
+  },
+  "Vault Studio tutorial 9x16.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 6664331,
+   "status": "ignored"
+  },
+  "VistaImageStudio_4x5_Insta_Feed.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 8688697,
+   "status": "ignored"
+  },
+  "VistaImageStudio_9x16_Reels_TikTok.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 9949444,
+   "status": "ignored"
+  },
+  "VistaImageStudio_Reel_9x16_FullScreen.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 9921605,
+   "status": "ignored"
+  },
+  "Vistaimagestudio ads.mp4": {
+   "reason": "other app (Media Vault, Vault Studio or Vista Image Studio): posted by their own lists, not by the Lazy Reader robot",
+   "size": 34049316,
+   "status": "ignored"
+  },
+  "created-video-visual-ast_01a23ad5-ed89-7832-956a-1666a6e6fcb5.mp4": {
+   "reason": "generic AI clip (AI-generated boy studying), no app footage or app sound, silent",
+   "size": 2813553,
+   "status": "rejected"
+  },
+  "hi-ai-father-son-listen-16x9.mp4": {
+   "reason": "landscape: not used for Shorts",
+   "size": 16444628,
+   "status": "rejected"
+  },
+  "hi-ai-father-son-listen-9x16.mp4": {
+   "reason": "Claude-made resize of the father-son video; already in the library as lr-hi-ai-father-son-listen-9x16",
+   "size": 14037115,
+   "status": "duplicate"
+  }
+ },
+ "note": "Files from C:\\AV\\Lazy-Reader\\Promo Videos and images already reviewed. key = file name; size in bytes. status: added | rejected | ignored | duplicate."
+}

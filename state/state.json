@@ -1,0 +1,38 @@
+{
+ "cycle": {
+  "6b1bc8ed5ead0a865d931f3d": {
+   "round": 0,
+   "used": [
+    "lr-en-english-hindi-gujarati",
+    "lr-en-open-anything",
+    "lr-en-smart-clean-quick-listen",
+    "lr-en-too-tired-to-read",
+    "lr-gu-bookmarks-notes-sleep",
+    "lr-gu-listen-and-follow",
+    "lr-gu-real-app-gujarati-reading",
+    "lr-hi-ai-father-son-listen-9x16",
+    "lr-howto-english-9x16",
+    "lr-reel-english-50s-9x16",
+    "vi-remove-background"
+   ]
+  },
+  "6b1d16915ead0a865da6b463": {
+   "round": 0,
+   "used": [
+    "img-vi-eraser"
+   ]
+  },
+  "6b1d18095ead0a865da6beb4": {
+   "round": 0,
+   "used": [
+    "img-lr-en-students",
+    "img-lr-en-too-tired",
+    "img-mv-full",
+    "img-vi-eraser"
+   ]
+  }
+ },
+ "legacy_log": [],
+ "log": [],
+ "pending": {}
+}

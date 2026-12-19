@@ -1,0 +1,55 @@
+name: Text maker
+on:
+  repository_dispatch:
+    types: [new-upload]
+  schedule:
+    - cron: "11 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: library
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml
+      - name: Look for new uploads
+        id: sync
+        run: python -m promo sync
+      - name: Install tools (only when something is waiting)
+        if: steps.sync.outputs.pending != '0'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg tesseract-ocr tesseract-ocr-hin tesseract-ocr-guj
+          pip install faster-whisper
+          curl -fsSL https://ollama.com/install.sh | sh
+      - name: Cache models
+        if: steps.sync.outputs.pending != '0'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.ollama
+            ~/.cache/huggingface
+          key: models-v1
+      - name: Start local model server
+        if: steps.sync.outputs.pending != '0'
+        run: |
+          nohup ollama serve > ollama.log 2>&1 &
+          sleep 8
+          ollama pull qwen2.5vl:3b || ollama pull moondream || true
+      - name: Analyse and write texts
+        if: steps.sync.outputs.pending != '0'
+        run: python -m promo analyze
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "Promo robot"; git config user.email "promo-robot@users.noreply.github.com"
+          git add -A data metadata state
+          git diff --cached --quiet || { git commit -m "Text maker: library updated"; git pull --rebase; git push; }

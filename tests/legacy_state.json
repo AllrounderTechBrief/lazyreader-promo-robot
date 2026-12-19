@@ -1,0 +1,107 @@
+{
+ "used": {
+  "6b1bc8ed5ead0a865d931f3d": {
+   "lr-en-too-tired-to-read": {
+    "date": "2026-12-12",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-hi-ai-father-son-listen-9x16": {
+    "date": "2026-12-14",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-gu-real-app-gujarati-reading": {
+    "date": "2026-12-15",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-reel-english-50s-9x16": {
+    "date": "2026-12-17",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-en-english-hindi-gujarati": {
+    "date": "2026-12-19",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-gu-listen-and-follow": {
+    "date": "2026-12-22",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-howto-english-9x16": {
+    "date": "2026-12-24",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-en-open-anything": {
+    "date": "2026-12-26",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-gu-bookmarks-notes-sleep": {
+    "date": "2026-12-29",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "lr-en-smart-clean-quick-listen": {
+    "date": "2026-12-31",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "video"
+   },
+   "vi-remove-background": {
+    "date": "2026-12-21",
+    "n": 0,
+    "app": "Vista Image Studio",
+    "kind": "video"
+   }
+  },
+  "6b1d18095ead0a865da6beb4": {
+   "img-lr-en-students": {
+    "date": "2026-12-19",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "image"
+   },
+   "img-lr-en-too-tired": {
+    "date": "2026-12-21",
+    "n": 0,
+    "app": "Lazy Reader",
+    "kind": "image"
+   },
+   "img-mv-full": {
+    "date": "2026-12-24",
+    "n": 0,
+    "app": "Media Vault",
+    "kind": "image"
+   },
+   "img-vi-eraser": {
+    "date": "2026-12-26",
+    "n": 0,
+    "app": "Vista Image Studio",
+    "kind": "image"
+   }
+  },
+  "6b1d16915ead0a865da6b463": {
+   "img-vi-eraser": {
+    "date": "2027-01-06",
+    "n": 0,
+    "app": "Vista Image Studio",
+    "kind": "image"
+   }
+  }
+ },
+ "log": []
+}

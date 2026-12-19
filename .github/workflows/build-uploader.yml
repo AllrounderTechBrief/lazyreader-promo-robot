@@ -1,0 +1,22 @@
+name: Build uploader EXE
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --noconsole --name LazyReaderPromoUploader --collect-all tkinter promo/uploader_entry.py
+      - name: Publish EXE on a release named tools
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view tools >/dev/null 2>&1 || gh release create tools --title "Tools" --notes "Uploader EXE" --prerelease
+          gh release upload tools dist/LazyReaderPromoUploader.exe --clobber

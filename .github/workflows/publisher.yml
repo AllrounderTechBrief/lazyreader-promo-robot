@@ -1,0 +1,42 @@
+name: Publisher
+on:
+  schedule:
+    - cron: "0 17 * * 0"   # Sunday 18:00 Dublin in summer
+    - cron: "0 18 * * 0"   # Sunday 18:00 Dublin in winter
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Dry run (true = only show the plan)"
+        default: "true"
+permissions:
+  contents: write
+concurrency: library
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_API_KEY_2: ${{ secrets.BUFFER_API_KEY_2 }}
+    steps:
+      - name: Only at 18:00 Dublin time (scheduled runs)
+        id: hour
+        run: |
+          h=$(TZ=Europe/Dublin date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" != "18" ]; then echo "go=no" >> $GITHUB_OUTPUT; else echo "go=yes" >> $GITHUB_OUTPUT; fi
+      - uses: actions/checkout@v4
+        if: steps.hour.outputs.go == 'yes'
+      - uses: actions/setup-python@v5
+        if: steps.hour.outputs.go == 'yes'
+        with: {python-version: "3.12"}
+      - name: Plan and post
+        if: steps.hour.outputs.go == 'yes'
+        run: |
+          if [ "${{ github.event.inputs.dry }}" = "true" ]; then python -m promo publish --dry; else python -m promo publish; fi
+      - name: Remember what was posted
+        if: always() && steps.hour.outputs.go == 'yes'
+        run: |
+          git config user.name "Promo robot"; git config user.email "promo-robot@users.noreply.github.com"
+          git add -A state
+          git diff --cached --quiet || { git commit -m "Publisher: posts planned"; git pull --rebase; git push; }
