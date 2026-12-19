@@ -30,9 +30,152 @@
     "img-mv-full",
     "img-vi-eraser"
    ]
+  },
+  "6b264918b77058c04020fa05": {
+   "round": 0,
+   "used": [
+    "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+    "lr-en-smart-clean-quick-listen",
+    "vi-magic-eraser",
+    "media-vault-how-hi",
+    "media-vault-how-en",
+    "lr-gu-real-app-gujarati-reading"
+   ]
+  },
+  "6b264c21b77058c04021210e": {
+   "round": 0,
+   "used": [
+    "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+    "lr-gu-bookmarks-notes-sleep",
+    "lr-hi-ai-father-son-listen-9x16",
+    "lr-en-too-tired-to-read",
+    "lr-gu-real-app-gujarati-reading",
+    "lr-howto-english-9x16"
+   ]
+  },
+  "6b264dfcb77058c0402132be": {
+   "round": 0,
+   "used": [
+    "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+    "media-vault-how-en",
+    "img-vi-eraser",
+    "lr-gu-listen-and-follow",
+    "img-lr-en-too-tired",
+    "lr-reel-english-50s-9x16"
+   ]
   }
  },
+ "last_ok": "2026-12-19T10:53:23.705689+00:00",
  "legacy_log": [],
- "log": [],
+ "log": [
+  {
+   "buffer": "6b2662244d1fecd24aa4597a",
+   "item": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+   "service": "facebook",
+   "when": "2026-12-20T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b266226a35e6e409dbad783",
+   "item": "media-vault-how-en",
+   "service": "facebook",
+   "when": "2026-12-23T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622726775268ff462969",
+   "item": "img-vi-eraser",
+   "service": "facebook",
+   "when": "2026-12-25T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b266228a35e6e409dbad785",
+   "item": "lr-gu-listen-and-follow",
+   "service": "facebook",
+   "when": "2026-12-27T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622926775268ff46296b",
+   "item": "img-lr-en-too-tired",
+   "service": "facebook",
+   "when": "2026-12-30T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622bd0c4ec9f2a552152",
+   "item": "lr-reel-english-50s-9x16",
+   "service": "facebook",
+   "when": "2027-01-01T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622cd0c4ec9f2a55215a",
+   "item": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+   "service": "instagram",
+   "when": "2026-12-20T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622da35e6e409dbad909",
+   "item": "lr-gu-bookmarks-notes-sleep",
+   "service": "instagram",
+   "when": "2026-12-23T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26622fd0c4ec9f2a55215b",
+   "item": "lr-hi-ai-father-son-listen-9x16",
+   "service": "instagram",
+   "when": "2026-12-25T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26623087352906be1a14f5",
+   "item": "lr-en-too-tired-to-read",
+   "service": "instagram",
+   "when": "2026-12-27T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b266232d0c4ec9f2a552271",
+   "item": "lr-gu-real-app-gujarati-reading",
+   "service": "instagram",
+   "when": "2026-12-30T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b266233b69b913abbbda760",
+   "item": "lr-howto-english-9x16",
+   "service": "instagram",
+   "when": "2027-01-01T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b2662344d1fecd24aa45e20",
+   "item": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13",
+   "service": "youtube",
+   "when": "2026-12-19T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b2662364d1fecd24aa45e22",
+   "item": "lr-en-smart-clean-quick-listen",
+   "service": "youtube",
+   "when": "2026-12-22T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26623787352906be1a1690",
+   "item": "vi-magic-eraser",
+   "service": "youtube",
+   "when": "2026-12-24T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b266239b69b913abbbda975",
+   "item": "media-vault-how-hi",
+   "service": "youtube",
+   "when": "2026-12-26T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26623aa35e6e409dbade90",
+   "item": "media-vault-how-en",
+   "service": "youtube",
+   "when": "2026-12-29T14:30:00+00:00"
+  },
+  {
+   "buffer": "6b26623ba35e6e409dbade91",
+   "item": "lr-gu-real-app-gujarati-reading",
+   "service": "youtube",
+   "when": "2026-12-31T14:30:00+00:00"
+  }
+ ],
  "pending": {}
 }
