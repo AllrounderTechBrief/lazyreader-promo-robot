@@ -20,7 +20,7 @@ def check(meta, settings):
             if m:
                 reasons.append(f'{label}: found "{m.group(0)}"')
                 break
-    if not re.search(r'lazy\s?reader', blob + ' ' + meta.get('source_name', ''), re.I):
+    if not meta.get('app') and not re.search(r'lazy\s?reader', blob + ' ' + meta.get('source_name', ''), re.I):
         reasons.append('no "Lazy Reader" in file name, speech or on-screen text: may be another app, or the app name is not shown')
     for c in settings.get('competitors', []):
         if re.search(r'(?<!\w)' + re.escape(c.lower()) + r'(?!\w)', blob):

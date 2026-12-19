@@ -1,0 +1,23 @@
+# Texts for Media Vault videos. Used for every file whose name contains "MediaVault" or "Media Vault".
+# The words are fixed: no model writes anything for this app. JP's "ok" is always asked first.
+app: Media Vault
+match: 'media[\s_-]?(vault|valut)'
+site: mobile-vault.thestreamic.in
+ask_owner: true
+footer: |-
+  Media Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in
+  Example pictures and numbers shown in the app.
+voice_line: ""
+short_footer: "For Windows: mobile-vault.thestreamic.in"
+short_tag: "#PhotoBackup"
+linkedin_line: "For Windows: mobile-vault.thestreamic.in"
+hashtags:
+  en: ["#Shorts", "#PhotoBackup", "#iPhone", "#Android", "#TravelPhotos", "#MediaVault"]
+fixed:   # first match in the file name wins
+  - {name: "phone full", hook: "Phone full? Plug it into your PC, press one button, and Media Vault copies your photos and videos to your own drive. Every copy is checked twice and sorted by place and day.", title: "Phone Full? Back Up Photos to Your Own Drive"}
+  - {name: "did every photo", hook: "Did every photo make it? At the end Media Vault compares phone and drive: photos, videos and total size. If one is missing, it tells you which one.", title: "iPhone Photo Backup That Counts Every File"}
+  - {name: "where was this", hook: "IMG_4229. Where was that again? Media Vault reads the photo's GPS and makes one folder per place and day. Place names are built in, so it needs no internet.", title: "Sort Travel Photos by Place and Day"}
+templates:
+  en:
+    - {hook: "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.", title: "Phone Photo Backup for Windows"}
+banned_in_generated: []

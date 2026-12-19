@@ -115,8 +115,10 @@ def process(gh, lib, settings, backends, brand, root=ROOT, log=print):
             shutil.rmtree(tmp, ignore_errors=True)
         add_usage(meta.get('seconds', 0), root)
         save_json(Path(root) / 'metadata' / it['id'] / 'metadata.json', meta)
+        if meta.get('app'):
+            it['app'] = meta['app']
         it['meta'] = f"metadata/{it['id']}/metadata.json"; it['lang'] = meta.get('lang', 'en'); it['duration'] = meta['analysis'].get('duration')
-        needs_owner = bool(meta['hold']) or it.get('recheck')
+        needs_owner = bool(meta['hold']) or it.get('recheck') or meta.get('ask_owner')
         if not needs_owner and lib['meta']['review_slots_used'] < settings['approval_first_n']:
             lib['meta']['review_slots_used'] += 1; needs_owner = True
         if needs_owner:

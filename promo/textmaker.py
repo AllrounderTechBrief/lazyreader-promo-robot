@@ -134,13 +134,26 @@ def _pick_template(brand, lang, sha):
     return tpls[int(hashlib.sha256((sha or '').encode()).hexdigest(), 16) % len(tpls)]
 
 
-def make_texts(meta, brand, backends, sha):
-    lang = meta['transcript'].get('lang') or 'en'
+def brand_for(name, default, folder=None):
+    """Another app's video gets that app's texts: config/*-brand.yml with a 'match' pattern for the file name."""
+    import yaml
+    for f in sorted((Path(folder) if folder else Path(__file__).resolve().parent.parent / 'config').glob('*-brand.yml')):
+        b = yaml.safe_load(f.read_text(encoding='utf-8'))
+        if b.get('match') and re.search(b['match'], name or '', re.I):
+            return b
+    return default
+
+
+def make_texts(meta, brand, backends, sha, name=''):
+    fixed = next((x for x in brand.get('fixed', []) if x['name'].lower() in re.sub(r'[\s_-]+', ' ', name).lower()), None)
+    lang = 'en' if brand.get('match') else meta['transcript'].get('lang') or 'en'
     lang = lang if lang in ('en', 'hi', 'gu') else 'en'
     meta['lang'] = lang
     hook = title = None
     source = 'template'
-    if lang == 'en' and meta['analysis'].get('ok') and meta['vision'].get('description') is not None:
+    if fixed:
+        hook, title, source = fixed['hook'], fixed['title'], 'fixed'
+    elif not brand.get('match') and lang == 'en' and meta['analysis'].get('ok') and meta['vision'].get('description') is not None:
         prompt = ('Write a hook and title for a short social video about the app Lazy Reader.\n'
                   'Use ONLY these facts:\n- ' + '\n- '.join(brand['facts']) +
                   f"\n\nSpeech in the video: {meta['transcript']['text'][:800]}\nText on screen: {meta['ocr']['text'][:500]}\n"
@@ -163,18 +176,21 @@ def make_texts(meta, brand, backends, sha):
         tags = tags.replace('#Shorts', '').strip()
     voice = (brand.get('voice_line') or '').strip()
     body = hook + '\n\n' + brand['footer'] + '\n' + (voice + '\n' if voice else '') + '\n' + tags
-    short = (hook + '\n' + brand['short_footer'] + '\n#TextToSpeech')[:290]
+    short = (hook + '\n' + brand['short_footer'] + '\n' + brand.get('short_tag', '#TextToSpeech'))[:290]
     full_title = (title + (' #Shorts' if '#Shorts' in tags and len(title) <= 80 else ''))[:90]
     meta['texts'] = {'titles': [full_title], 'captions': [body], 'short': [short],
-                     'linkedin': [hook + '\n\nFree: ' + brand['site'] + '\n\n' + tags.replace('#Shorts', '').strip()]}
+                     'linkedin': [hook + '\n\n' + brand.get('linkedin_line', 'Free: ' + brand['site']) + '\n\n' + tags.replace('#Shorts', '').strip()]}
     meta['text_source'] = source
     return meta
 
 
 def build(path, sha, name, backends, settings, brand, workdir):
     t0 = time.time()
+    brand = brand_for(name, brand)
     meta = analyze(path, backends, settings, workdir)
-    make_texts(meta, brand, backends, sha)
+    make_texts(meta, brand, backends, sha, name)
+    if brand.get('match'):
+        meta.update(app=brand['app'], ask_owner=bool(brand.get('ask_owner')))
     meta.update(sha256=sha, source_name=name, generated_at=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()))
     meta['hold'] = hold.check(meta, settings)
     meta['seconds'] = round(time.time() - t0, 1)
