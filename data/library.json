@@ -21,6 +21,8 @@
   },
   "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13": {
    "ai": false,
+   "approved_at": "2026-12-19T10:49:47Z",
+   "approved_by": "owner",
    "asset_id": 905439127,
    "asset_name": "3b6923e5c9f9e6def1730ef31a581ecdbcc1d3a83aed0715062637e7c525cb13.mp4",
    "duration": 10.125,
@@ -35,7 +37,7 @@
    ],
    "size": 1668425,
    "source": "folder",
-   "status": "pending_approval",
+   "status": "approved",
    "tag": "lib-001"
   },
   "3ea3dda65df582425c8c3cc0b90faa0031d7dcced6d053fd7a8237ca3a13c50b": {
