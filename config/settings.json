@@ -5,7 +5,7 @@
  "repo": "AllrounderTechBrief/lazyreader-promo-robot",
  "accounts": [
   {"name": "main (YouTube Prerak's tech World)", "key_env": "BUFFER_API_KEY", "org": "6b1bc2c5a04958034d6fe2e8", "services": ["youtube"]},
-  {"name": "dublindiaries6 (YouTube, Instagram, Facebook)", "key_env": "BUFFER_API_KEY_2", "org": "auto", "services": ["youtube", "instagram", "facebook"]}
+  {"name": "second account (YouTube, Instagram, Facebook)", "key_env": "BUFFER_API_KEY_2", "org": "auto", "services": ["youtube", "instagram", "facebook"]}
  ],
  "timezone": "Europe/Dublin",
  "run_note": "Publisher workflow runs Sunday 18:00 Europe/Dublin (publisher.yml). Change the cron there.",
