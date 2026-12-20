@@ -1,0 +1,46 @@
+{
+ "analysis": {
+  "duration": 47.6,
+  "errors": [],
+  "has_audio": true,
+  "height": 1080,
+  "ok": true,
+  "width": 1920
+ },
+ "generated_at": "2026-12-20T12:05:52Z",
+ "hold": [
+  "landscape or square (1920x1080): Shorts and Reels need vertical",
+  "'best' / No.1 claim: found \"best\"",
+  "no \"Lazy Reader\" in file name, speech or on-screen text: may be another app, or the app name is not shown"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "Create a new project\n\nChoose a preset or start with a blank project. We'll set the best settings for you.\n\n6\n\nOpen Project\n\nBrowse your files\n\nPopular Presets\n\nYouTube Shorts Instagram Reels\n9:16 - 1080x1920 906 - 1080x1920,\n\nસ...\n16:9 \"19201080.\n\nTemplates\n\n& 0\n\nImport Media Copy from phone\nAdd media to timeline Stark with your phone\nVideos\nજ ૦ ૭\nInstagram Feed TikTok Podcast\n\n4:5 1080x1350 9:16 1080x1920 169 * 1920*1080,\n૦-5 istora\n\n[3 Project media\n\nEffects\n\nVoice\n\nCopying video 3 of 4\n\n‘Open Project\n\n| (BERBER «Sequence\n\n75%\n\nSearch media\n\nSalzburg view. MOV\n\nCancel\n\nRecent\n\nAlpine chalet MOV\n\n૧\n\nSOURCE\n\nAlps and lakes\n\nPROGRAM\n\n49204086 -\n\n૩9705\n\nIN 60:600:0(\nAdd titles in seconds\nReady-made styles you can change in place\n\nલ Vistora. file Edit View Tools Help OpenProject_ As anc ines nara changes — Sa ભજ\n\nદી 300 08:00:32:06 0७8 60: 08:32:00 1૮ 99;60:03:06.\n\nTite Stusio exon ap\n\nભાત, 1૦% third ઇતાહતકળરાક ઇશ ૮૩૩૫૦૦,\nr Side opener 10૦૩ Calout Podcast | Gaming\n\nQucte Subscibe CTA Shors caption\n\nSoculhendine | Endereats | Diecea by\n\nClean Minmat\n\noa\ncoterie\n—*\name છ ૬૩ શિર «QO» teen\n\noo Bzeaon4 8 +\nRecord your screen and voice\n\nScreen, camera, webcam or microphone\n\nહા Vistora દાટ Edit View Tools Help\n\nOpen Project Alps and lakes\n7 —— SOURCE PROGRAM 1920x1080 - 30/05, 1પ 6૦:00:90\nMedia\n(0) (ht Screen & camera\nRecord\nze a\noe G@ Screen & voice\n\nTransitions Webcam\n\n@ Voice recorder\n\nile\nEXPORT VIDEO\n\n.\nYouTube Shorts YouTube 1080p High Quality\n1920 x 1080 - 16:9 - landscape * 30\nInstagram fps\nH.264 Quick Sync - ICQ 18\n७७ Best for standard YouTube uploads in\nFull HD (Fast Export pipeline)\nOUTPUT FILE\n\nYouTube 1080p Fast (Quick\nSyne)\n\n1920 x 1080 - 16:9 - landscape - 30\nfps\n\nH.264 Quick Sync - ICQ 18\n‘Speed-optimized Full HD via Fast\nExport. High ICQ quality (=CRF 18),\nYouTube loudness, BT.709. Adaptive\nhardware encoder at export time.\n\nYouTube 4K UHD\n\n3840 x 2160 * 16:9 * landscape * 30\nfps (project)\n\nH.264 - 35M target\n\nPremium long-form 4K uploads for\nYouTube\n\nPROFILE ADVANCE\n\n‘Auto-scaled for this PC * H.264 software (CPU - auto-tuned). Preview auto-scaled to 540p (Low RAM). Export resolution stays full fidelity.\n\nFILE NAME\n‘Alps_and_lakes\n\nSAVE LOCATION\n\nChoose...\n\n‘When export finishes, the MP4 is saved to the Vistora Exports folder. The full path is shown when done — open that folder in Explorer yourself. Choose... is\n\n‘optional.\nYour videos. Your PC.\n\nVistora edits on your own computer. No upload needed.\n\nVistora for Windows 10 and 11"
+ },
+ "seconds": 229.9,
+ "sha256": "8f99affea4916779c9b93fa097174b0beeb26589e0a0868385ab9f8181e97ae2",
+ "source_name": "Vistora 1.5 - Full trailer 16x9.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Say goodbye to boring reading sessions and hello to the Lazy Reader app. It's the ultimate tool for text-to-speech in English, Hindi, and Gujarati.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Say goodbye to boring reading sessions and hello to the Lazy Reader app. It's the ultimate tool for text-to-speech in English, Hindi, and Gujarati.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Say goodbye to boring reading sessions and hello to the Lazy Reader app. It's the ultimate tool for text-to-speech in English, Hindi, and Gujarati.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader: The Ultimate Text-to-Speech App #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a video editing interface with options to create a new project, import media, and record screen and voice. There are no people visible on the screen. The text includes \"Start from your phone,\" \"Watch your clips arrive,\" \"Add titles in seconds,\" \"Record your screen and voice,\" and \"Export for every platform.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

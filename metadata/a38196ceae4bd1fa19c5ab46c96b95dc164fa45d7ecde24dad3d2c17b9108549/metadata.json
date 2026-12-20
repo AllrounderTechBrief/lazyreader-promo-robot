@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 38.8,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "generated_at": "2026-12-20T12:07:40Z",
+ "hold": [
+  "no \"Lazy Reader\" in file name, speech or on-screen text: may be another app, or the app name is not shown"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "oe phone\n\n) 8 project\n4 Vistora દાટ हवा\n\na\n\nview\n\nTools Help Open Project\n\nProject media ey\nfey tooo 100%\nCoe\n\nભરા અ\n\nSuiburg view MOV\n\nsour\nAdd titles in seconds\n\nReady-made styles you can change in place\n00०७\n\njicrophone\n\nes File Edit View Tools Help | OpenProject &\n\nहि... डिक create sa\nBo sree\nBa पर seemevoice\n\nE\n[903 10809 ouek\nSil\n\n૦૦૯૯૯૮ 38 some (૧૪ and Pen tec pam RAD ae\n/\n\nx\n\nYour videos. Your PC.\n\nVistora edits on your own\ncomputer. No upload needed.\n\nVistora for Windows 10 and 11"
+ },
+ "seconds": 107.4,
+ "sha256": "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549",
+ "source_name": "Vistora 1.5 - Short 3 - Every feature 9x16.mp4",
+ "text_source": "model:qwen2.5vl:3b",
+ "texts": {
+  "captions": [
+   "Unlock your phone's full potential with Lazy Reader - the ultimate text-to-speech app that reads text aloud in English, Hindi, and Gujarati.\n\nFree on Microsoft Store and in your browser 👉 lazyreader.thestreamic.in\nAndroid app: invite-only beta – email thestreamic@gmail.com with your Gmail to join.\nNarration: AI voice · App sound: real Lazy Reader recording\n\n#Shorts #TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "linkedin": [
+   "Unlock your phone's full potential with Lazy Reader - the ultimate text-to-speech app that reads text aloud in English, Hindi, and Gujarati.\n\nFree: lazyreader.thestreamic.in\n\n#TextToSpeech #ReadAloud #PDFReader #StudyTips #LazyReader"
+  ],
+  "short": [
+   "Unlock your phone's full potential with Lazy Reader - the ultimate text-to-speech app that reads text aloud in English, Hindi, and Gujarati.\nFree: lazyreader.thestreamic.in\n(AI voice narration)\n#TextToSpeech"
+  ],
+  "titles": [
+   "Lazy Reader: The Ultimate Text-to-Speech App #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The contact sheet shows a video editing app interface with various features such as importing clips from a phone, watching clips arrive, adding titles, recording screen and voice, and exporting for different platforms. No people are visible on the screen. The readable text includes \"Vistora\" and \"Your videos. Your PC.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}
