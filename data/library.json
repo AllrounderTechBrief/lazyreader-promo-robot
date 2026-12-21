@@ -260,17 +260,22 @@
   },
   "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f": {
    "ai": false,
+   "app": "Media Vault",
    "asset_id": 914756716,
    "asset_name": "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f.mp4",
+   "duration": 23.6,
    "first_seen": "2026-12-21T08:17:27Z",
    "id": "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f",
+   "issue": 19,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f/metadata.json",
    "names": [
     "MediaVault - Short 1 - Phone full 9x16.mp4"
    ],
    "size": 16510791,
    "source": "folder",
-   "status": "uploaded",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549": {
@@ -353,17 +358,22 @@
   },
   "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc": {
    "ai": false,
+   "app": "Media Vault",
    "asset_id": 914757387,
    "asset_name": "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc.mp4",
+   "duration": 19.4,
    "first_seen": "2026-12-21T08:17:27Z",
    "id": "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc",
+   "issue": 20,
    "kind": "video",
+   "lang": "en",
+   "meta": "metadata/dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc/metadata.json",
    "names": [
     "MediaVault - Short 3 - Where was this 9x16.mp4"
    ],
    "size": 12554854,
    "source": "folder",
-   "status": "uploaded",
+   "status": "pending_approval",
    "tag": "lib-001"
   },
   "img-lr-en-parents": {

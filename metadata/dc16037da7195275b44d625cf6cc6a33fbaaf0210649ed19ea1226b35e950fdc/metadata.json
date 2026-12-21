@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 19.4,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T15:01:20Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "One folder\nper place and day.\n\nBs Dublin-Oct-19-2026\n\nશિ Zirich-Aug-02-2026\nah es\n@ Barcelona-Jun-14-2026\n\nकक Lisbon-May-03-2026\nFound from\nthe photo's GPS.\n\nPlace names are ह in.\nNo internet needed.\nAllyour trips.\nOne library.\nMedia Vault\n\nYour trips, sorted for you.\n\nFor Windows 10 and 11 * example pictures\nMedia Vault\n\nYour trips, sorted for you.\n\nFor Windows 10 and 11 * example pictures"
+ },
+ "seconds": 37.0,
+ "sha256": "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc",
+ "source_name": "MediaVault - Short 3 - Where was this 9x16.mp4",
+ "text_source": "fixed",
+ "texts": {
+  "captions": [
+   "IMG_4229. Where was that again? Media Vault reads the photo's GPS and makes one folder per place and day. Place names are built in, so it needs no internet.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "IMG_4229. Where was that again? Media Vault reads the photo's GPS and makes one folder per place and day. Place names are built in, so it needs no internet.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "IMG_4229. Where was that again? Media Vault reads the photo's GPS and makes one folder per place and day. Place names are built in, so it needs no internet.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "Sort Travel Photos by Place and Day #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a media vault with folders for different places and dates, and images of landscapes. The text includes \"One folder per place and day,\" \"Where was this again?\" and \"All your trips. One library.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

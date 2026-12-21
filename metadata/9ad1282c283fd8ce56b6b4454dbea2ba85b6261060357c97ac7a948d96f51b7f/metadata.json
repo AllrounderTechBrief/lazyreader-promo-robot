@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 23.6,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T15:00:42Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "ગન drive\n\n312 copied\nSorted by\n— day.\nશદ Dublin-Oct-19-2026\n_ Bi Ziirich-Aug-02-2026\n\nશિ Barcelona-Jun-14-2026\n\nकक Lisbon-May-03-2026\n\n~~\nMedia Vault\n\nYour phone memories,\nsafe on your own drive.\n\nFor Windows 10 and 11- example pictures\nMedia Vault\n\nYour phone memories,\nsafe on your own drive.\n\nFor Windows 10 and 11 * example pictures"
+ },
+ "seconds": 51.2,
+ "sha256": "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f",
+ "source_name": "MediaVault - Short 1 - Phone full 9x16.mp4",
+ "text_source": "fixed",
+ "texts": {
+  "captions": [
+   "Phone full? Plug it into your PC, press one button, and Media Vault copies your photos and videos to your own drive. Every copy is checked twice and sorted by place and day.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "Phone full? Plug it into your PC, press one button, and Media Vault copies your photos and videos to your own drive. Every copy is checked twice and sorted by place and day.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "Phone full? Plug it into your PC, press one button, and Media Vault copies your photos and videos to your own drive. Every copy is checked twice and sorted by place and day.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "Phone Full? Back Up Photos to Your Own Drive #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a phone with a full storage message, a notification of data copied to a drive, and a Media Vault section with folders for different locations and dates. No people appear in the video frames. The readable on-screen text includes \"Phone full?\", \"Copy it all to your drive.\", \"Your drive 312 copied.\", \"Sorted by place and day.\", \"Dublin-Oct-19-2026\", \"Zürich-Aug-02-2026\", \"Barcelona-Jun-14-2026\", \"Lisbon-May-03-2026\", \"Media Vault\", \"Your phone memories, safe on your own drive.\", \"mobile-vault.thestreamic.in\", \"For Windows 10 and 11 - example pictures\", and \"Media Vault\", \"Your phone memories, safe on your own drive.\", \"mobile-vault.thestreamic.in\", \"For Windows 10 and 11 - example pictures\".",
+  "model": "qwen2.5vl:3b"
+ }
+}
