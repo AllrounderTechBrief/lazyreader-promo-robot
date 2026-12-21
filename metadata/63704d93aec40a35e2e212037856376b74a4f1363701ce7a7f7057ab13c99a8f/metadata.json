@@ -1,0 +1,46 @@
+{
+ "analysis": {
+  "duration": 38.8,
+  "errors": [],
+  "has_audio": true,
+  "height": 1080,
+  "ok": true,
+  "width": 1920
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T08:24:15Z",
+ "hold": [
+  "landscape or square (1920x1080): Shorts and Reels need vertical"
+ ],
+ "lang": "en",
+ "ocr": {
+  "text": "One phone.\nAlmost full.\n\nStorage 63% full\nMeet Media Vault.\n\n# Home\n\nYour photos and videos, checked and 2७४७ 00 your own drive,\n\n3% 18 Apple enone coonscted\na 312 new to back up\n\nei 5,47 0810 photos anc videos, 2.730 o 3,042 are already ste. (=)\n\nडे vocind vp\n\n3 8 કયાક Freeuppnone space\n\n% set atte copy\n\n= This १० (2) - 2104 08 ree everthing new .\n\nજ\n\n૦ 5 188.86 MB 5\n\n*\n\nLatest in your library\n\nपका Sn PP हा es सात\n1 ક ee etd\n\n0 દારકા 0 Last backup\n°\n\n*૦ ૬૪%\n\nજઃ very copy checked twice.\n\nBack up\n\n‘Apple Phone every copy was ead back and compared withthe orginal\n\nછ 312 new photos and videos are safe\n\n312 2,726 4 5.47 GB -\nજના backed up કારક ate Septestes oped coped to\n૪ Final check: phone and drive match\n(On the phone On the ceive\nPhotos 1,905 1905\nVideos 1104 1408 સ\nEdit notes (AAE) 33 33 સ\n44.9968 y\n\nTota size 449968\n‘A Live Photo counts as one phate and ane short video, 0 the numbers can be higher than in the Photos app.\n\n1 = openthetoiser 0૦૦૦\nOne folder per place and day.\n\nff Dublin-Oct-19-2026 जि Zirich-Aug-02-2026\n\nff Barcelona-Jun-14-2026 | Lisbon-May-03-2026\nAttn iy Ams\nMedia Vault\n\nYour phone memories, safe on your own drive.\n\nFor Windows 10 and 11- example pictures"
+ },
+ "seconds": 126.1,
+ "sha256": "63704d93aec40a35e2e212037856376b74a4f1363701ce7a7f7057ab13c99a8f",
+ "source_name": "MediaVault - Trailer 16x9.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "Phone Photo Backup for Windows #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The contact sheet shows a smartphone with a full screen of photos, a media vault app interface with a 312 photo backup progress bar, and a media vault app screen displaying a list of backed-up photos. No people appear in the video frames. The readable text includes \"One phone. Almost full.\", \"One folder per place and day.\", \"Meet Media Vault.\", \"Every copy checked twice.\", \"Storage 63% full.\", \"Dublin-Oct-19-2026\", \"Zürich-Aug-02-2026\", \"Barcelona-Jun-14-2026\", \"Lisbon-May-03-2026\", \"Media Vault\", \"mobile-vault.thestream.in\", and \"For Windows 10 and 11 - example pictures\".",
+  "model": "qwen2.5vl:3b"
+ }
+}

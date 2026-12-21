@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 60.4,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T08:21:07Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "© wedia ५००५\n\nफ़ोन भर गया? हज\nसब अपनी ड्राइव में कॉपी\n\nSo = et ०००००\nनै Copying May 2025\n24% ॥146.0588)40/ - 1297 sen ક૦ a વંત mont lig\na 1,228 0\ncoved shea\nJust copied\n\nrah amg arora oh જોર ct દે\n\nदेखिए, सब कुछ अपनी ड्राइव में कैसे कॉपी\nकरें।\n© media vautt\n\nep\nजगह चुनिए\n\nHome\n\n७ “0 63૦૦૦ connected\n\nA backup is running\n\n| જાતા a\n\nअसली आईफ़ोन बैकअप। निजी फ़ोटो ue દૈ,\n\nहार्ड ड्राइव, USB ड्राइव या नेटवर्क फ़ोल्डर।\n© media vauit\n\nबैकअप शुरू\n\n36GB 15.45 MB/s\n\nअसली आईफ़ोन बैकअप। निजी फ़ोटो घुंचली हैं।\n\nऔर कितना समय बाकी है, सब सामने दिखता\nहै।\n\n—\n© media vauit\n\nserge કેરા\n\nआख़िर में, सब कुछ जगह और महीने के\n\nहिसाब से\n\n.\n© media vautt\n\nअर्ली एक्सेस से जुड़िए\n\nMedia Vault\n\nWindows 10 और 11 के लिए। अभी टेस्टिंग में।\n\nविंडोज़ के लिए मीडिया वॉल्ट अभी टेस्टिंग में\nहै।\n© media vautt =\n\nअलीं एक्सेस से जुड़िए\n\nMedia Vault\n\nWindows 10 और 11 के लिए। अभी टेस्टिंग में।\n\nअर्ली एक्सेस से जुड़िए।"
+ },
+ "seconds": 98.6,
+ "sha256": "1b3b3ef9c5963eab583a12995cb9493850e0f33dc4ba455ee3d2ceea3584abf4",
+ "source_name": "media-vault-how-it-works-hi-9x16.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "Phone Photo Backup for Windows #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "hi",
+  "text": "फोँ पोटो और वीडियो से बफर गया है देखिये सब कुछ अपनी द्राईव में कैसे कोपी करे पहला कदम अईफों को केबल से जोडिये और अनलोग कीजिये दुस्रा कदम चुनिये की कोपी कहा रकनी है हार्द्द्डाईव यूस्पी ड्राईव या नेट्वर्क फुल्डर फिर चुनिये क्या कोपी करना है सब कुछ नया या सरव कुछ तारीक ही या जगे तीस्रा कदम बैकव शुरू कीजिये कुँँसा महीना कोपी हूरा है स्पीट क्या है और कितना समें बाकी है अगर में सब कुछ जगाहा और महीने के हिसाप से सादारन फुल्डरो में मिलता है खोलने के लिए आप की ज़ोरत नहीं केबल निकल गई तुबारा जोडिये जो बाकी है वही कोपी होगा विन्डोस के लिए मीर्या वाल्ट अभी तेस्टिएंग में है विन्डोस के लिए मीर्या वाल्ट अभी तेस्टिएंग में है अरली एकसे से जो दीखाए"
+ },
+ "vision": {
+  "description": "The contact sheet shows a series of video frames from an app called \"Media Vault.\" The app screen displays various screens with text in Hindi, including information about file copying, backup processes, and file locations. There are no people visible in the frames, and the text on-screen includes phrases like \"Copying May 2025,\" \"A backup is running,\" and \"Media Vault Windows 10 & 11.\"",
+  "model": "qwen2.5vl:3b"
+ }
+}

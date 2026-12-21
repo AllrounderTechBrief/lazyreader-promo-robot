@@ -19,6 +19,26 @@
    "status": "held",
    "tag": "lib-001"
   },
+  "1b3b3ef9c5963eab583a12995cb9493850e0f33dc4ba455ee3d2ceea3584abf4": {
+   "ai": false,
+   "app": "Media Vault",
+   "asset_id": 914756390,
+   "asset_name": "1b3b3ef9c5963eab583a12995cb9493850e0f33dc4ba455ee3d2ceea3584abf4.mp4",
+   "duration": 60.4,
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "1b3b3ef9c5963eab583a12995cb9493850e0f33dc4ba455ee3d2ceea3584abf4",
+   "issue": 15,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/1b3b3ef9c5963eab583a12995cb9493850e0f33dc4ba455ee3d2ceea3584abf4/metadata.json",
+   "names": [
+    "media-vault-how-it-works-hi-9x16.mp4"
+   ],
+   "size": 8463855,
+   "source": "folder",
+   "status": "pending_approval",
+   "tag": "lib-001"
+  },
   "3082e11d672bedb026074713a90bd88907ebd49a382010798dee2fa891bbdc81": {
    "ai": false,
    "asset_id": 905794924,
@@ -119,6 +139,46 @@
    "status": "held",
    "tag": "lib-001"
   },
+  "625b8841aecd8e20832e6272cd4d038e341408d2dd406f49f9f1f35c4b8d6edc": {
+   "ai": false,
+   "app": "Media Vault",
+   "asset_id": 914756093,
+   "asset_name": "625b8841aecd8e20832e6272cd4d038e341408d2dd406f49f9f1f35c4b8d6edc.mp4",
+   "duration": 48.566667,
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "625b8841aecd8e20832e6272cd4d038e341408d2dd406f49f9f1f35c4b8d6edc",
+   "issue": 16,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/625b8841aecd8e20832e6272cd4d038e341408d2dd406f49f9f1f35c4b8d6edc/metadata.json",
+   "names": [
+    "media-vault-how-it-works-en-9x16.mp4"
+   ],
+   "size": 7425793,
+   "source": "folder",
+   "status": "pending_approval",
+   "tag": "lib-001"
+  },
+  "63704d93aec40a35e2e212037856376b74a4f1363701ce7a7f7057ab13c99a8f": {
+   "ai": false,
+   "app": "Media Vault",
+   "asset_id": 914757729,
+   "asset_name": "63704d93aec40a35e2e212037856376b74a4f1363701ce7a7f7057ab13c99a8f.mp4",
+   "duration": 38.8,
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "63704d93aec40a35e2e212037856376b74a4f1363701ce7a7f7057ab13c99a8f",
+   "issue": 17,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/63704d93aec40a35e2e212037856376b74a4f1363701ce7a7f7057ab13c99a8f/metadata.json",
+   "names": [
+    "MediaVault - Trailer 16x9.mp4"
+   ],
+   "size": 26270499,
+   "source": "folder",
+   "status": "held",
+   "tag": "lib-001"
+  },
   "6bd93084d55edb3b31464b4a02babc2d61b823214a811f9a76d46fa860a13f67": {
    "ai": false,
    "asset_id": 905439347,
@@ -159,6 +219,26 @@
    "status": "pending_approval",
    "tag": "lib-001"
   },
+  "8896a422f3803af3ead2adb97b0de2dedc64cf5fe60af856e703f480638c86cf": {
+   "ai": false,
+   "app": "Media Vault",
+   "asset_id": 914757053,
+   "asset_name": "8896a422f3803af3ead2adb97b0de2dedc64cf5fe60af856e703f480638c86cf.mp4",
+   "duration": 16.8,
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "8896a422f3803af3ead2adb97b0de2dedc64cf5fe60af856e703f480638c86cf",
+   "issue": 18,
+   "kind": "video",
+   "lang": "en",
+   "meta": "metadata/8896a422f3803af3ead2adb97b0de2dedc64cf5fe60af856e703f480638c86cf/metadata.json",
+   "names": [
+    "MediaVault - Short 2 - Did every photo make it 9x16.mp4"
+   ],
+   "size": 9316351,
+   "source": "folder",
+   "status": "pending_approval",
+   "tag": "lib-001"
+  },
   "8f99affea4916779c9b93fa097174b0beeb26589e0a0868385ab9f8181e97ae2": {
    "ai": false,
    "asset_id": 905793968,
@@ -176,6 +256,21 @@
    "size": 21924815,
    "source": "folder",
    "status": "held",
+   "tag": "lib-001"
+  },
+  "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f": {
+   "ai": false,
+   "asset_id": 914756716,
+   "asset_name": "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f.mp4",
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "9ad1282c283fd8ce56b6b4454dbea2ba85b6261060357c97ac7a948d96f51b7f",
+   "kind": "video",
+   "names": [
+    "MediaVault - Short 1 - Phone full 9x16.mp4"
+   ],
+   "size": 16510791,
+   "source": "folder",
+   "status": "uploaded",
    "tag": "lib-001"
   },
   "a38196ceae4bd1fa19c5ab46c96b95dc164fa45d7ecde24dad3d2c17b9108549": {
@@ -254,6 +349,21 @@
    "size": 13988166,
    "source": "folder",
    "status": "held",
+   "tag": "lib-001"
+  },
+  "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc": {
+   "ai": false,
+   "asset_id": 914757387,
+   "asset_name": "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc.mp4",
+   "first_seen": "2026-12-21T08:17:27Z",
+   "id": "dc16037da7195275b44d625cf6cc6a33fbaaf0210649ed19ea1226b35e950fdc",
+   "kind": "video",
+   "names": [
+    "MediaVault - Short 3 - Where was this 9x16.mp4"
+   ],
+   "size": 12554854,
+   "source": "folder",
+   "status": "uploaded",
    "tag": "lib-001"
   },
   "img-lr-en-parents": {

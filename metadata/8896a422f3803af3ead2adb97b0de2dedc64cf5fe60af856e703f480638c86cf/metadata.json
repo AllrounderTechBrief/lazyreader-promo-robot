@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 16.8,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T08:25:18Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "Did every\nphoto make it?\n\nOn your phone On your drive\n\n1,905 952\n\nPhotos Photos\n\n1,104 0\n\nVideos\n\n44.99GB 0.00GB\n\nTotal size Total size\nee\nake it?\n\nOn your phone On your drive\n\n1,905 છી 1,905\n\nPhotos Photos\n\n1,104 ७ 1,104\n\nVideos Videos\n\n44.99 GB é 44.99 GB\n\nTotal size Total size\nThe app counts\nso you don't.\n\nBack up\n\nopie enone every copy was ead Back and compared wiht erga\n\n@ 312 new photos and videos are safe\n\n312 2.728,\n\nनी\n_9 ‘Final cheek: phone and ive match\n2 ર\n\nन\n\nPhotos, videos and size:\nphone against ક\nOne missing?\n\nIt tells you\nMedia Vault\n\nCopies you can count on.\n\nFor Windows 10 and 11 * example pictures\nMedia Vault\n\nCopies you can count on.\n\nFor Windows 10 and 11 * example pictures"
+ },
+ "seconds": 61.6,
+ "sha256": "8896a422f3803af3ead2adb97b0de2dedc64cf5fe60af856e703f480638c86cf",
+ "source_name": "MediaVault - Short 2 - Did every photo make it 9x16.mp4",
+ "text_source": "fixed",
+ "texts": {
+  "captions": [
+   "Did every photo make it? At the end Media Vault compares phone and drive: photos, videos and total size. If one is missing, it tells you which one.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "Did every photo make it? At the end Media Vault compares phone and drive: photos, videos and total size. If one is missing, it tells you which one.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "Did every photo make it? At the end Media Vault compares phone and drive: photos, videos and total size. If one is missing, it tells you which one.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "iPhone Photo Backup That Counts Every File #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": ""
+ },
+ "vision": {
+  "description": "The app screen shows a comparison of photos and videos between a phone and a drive, highlighting that 1,905 photos and 1,104 videos are safe on the phone, while 1,905 photos and 1,104 videos are safe on the drive. The app screen also shows a backup screen with a message indicating that 312 new photos and videos are safe, and a progress bar showing the transfer status. The app screen does not show any people, and the readable on-screen text includes \"Did every photo make it?\", \"The app counts so you don't.\", \"One missing? It tells you which one.\", and \"Media Vault\".",
+  "model": "qwen2.5vl:3b"
+ }
+}

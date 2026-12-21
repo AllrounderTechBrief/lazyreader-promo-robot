@@ -1,0 +1,44 @@
+{
+ "analysis": {
+  "duration": 48.566667,
+  "errors": [],
+  "has_audio": true,
+  "height": 1920,
+  "ok": true,
+  "width": 1080
+ },
+ "app": "Media Vault",
+ "ask_owner": true,
+ "generated_at": "2026-12-21T08:22:07Z",
+ "hold": [],
+ "lang": "en",
+ "ocr": {
+  "text": "© media vaut\n\nPhone full?\nCopy it all to a,\ndrive.\n\nGp |\n\noN Copying May 2025\n24% CSS 1257 sen fer mo\n\n1,228 0\n\ncoed sty ate\n\nReal backup from an iPhone. Private photos blurred.\n\nHere is how to copy them all to your\nown drive.\n© media ५००६\n\nChoose where it goes\n\nHome\n\n७ “ર ૭9૦૦૦ connected\n\nAbackup is running\nFey the pre connected nd nce\n\nReal backup from an iPhone. Private photos blurred,\n\na hard drive, a USB drive ora\nnetwork folder.\n© media ५००६\n\nStart the Bi\n\n36GB 13.29 MB/s 13min\n\nieee\n\nReal backup from an iPhone. Private photos blurred.\n\nthe speed, and the time left.\n\n—_—\n© media ५००५\n\nSorted by कि\nmonth\n\nPlaces\n\nUsbon\n\nExample data\n\nin normal folders you can open\nwithout the app.\n\nનં\n© media vautt\n\nJoin early _\n\nMedia Vault\n\nFor Windows 10 and 11. In testing.\n\nMedia Vault for Windows is in\ntesting now.\n© media vautt\n\nJoin early —\n\nMedia Vault\n\nFor Windows 10 and 11. In testing.\n\nJoin early access."
+ },
+ "seconds": 58.5,
+ "sha256": "625b8841aecd8e20832e6272cd4d038e341408d2dd406f49f9f1f35c4b8d6edc",
+ "source_name": "media-vault-how-it-works-en-9x16.mp4",
+ "text_source": "template",
+ "texts": {
+  "captions": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nMedia Vault for Windows 10 and 11 👉 mobile-vault.thestreamic.in\nExample pictures and numbers shown in the app.\n\n#Shorts #PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "linkedin": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\n\nFor Windows: mobile-vault.thestreamic.in\n\n#PhotoBackup #iPhone #Android #TravelPhotos #MediaVault"
+  ],
+  "short": [
+   "Media Vault copies photos and videos from your phone to your own drive, checks every copy and sorts them by place and day.\nFor Windows: mobile-vault.thestreamic.in\n#PhotoBackup"
+  ],
+  "titles": [
+   "Phone Photo Backup for Windows #Shorts"
+  ]
+ },
+ "transcript": {
+  "lang": "en",
+  "text": "Phone full of photos and videos. Here is how to copy them all to your own drive. Step 1. Plug in your iPhone with a cable and unlock it. Step 2. Choose where your copies go. A hard drive, a USB drive, or a network folder. Then pick what to copy. Everything new or only some dates or places. Step 3. Start the backup. You see which month is being copied, the speed, and the time left. Every copy is checked and your files keep their original quality. At the end, everything is sorted by place and month in normal folders. You can open them without the app. Did the cable come out? Plug it in again. It carries on with what is missing. Media Vault for Windows is in testing now. Join Early Access."
+ },
+ "vision": {
+  "description": "The app screen shows a step-by-step guide for backing up photos and videos from a phone to a hard drive, USB drive, or network folder. The text includes instructions for copying photos and videos, choosing a destination, starting the backup, and joining early access for Media Vault for Windows 10 and 11.",
+  "model": "qwen2.5vl:3b"
+ }
+}
